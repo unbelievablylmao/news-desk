@@ -1,9 +1,251 @@
 {
- "updated": "2026-12-17T23:26:17.274725Z",
- "newest": "2026-12-17T23:04:15Z",
+ "updated": "2026-12-18T02:37:13.498332Z",
+ "newest": "2026-12-18T02:36:49Z",
  "sources_ok": 20,
  "sources_total": 21,
  "items": [
+  {
+   "h": "‘No longer just a crypto company’: Coinbase CEO Brian Armstrong declares agentic finance as new strategy focus",
+   "s": "Coinbase has already rolled out its in-app AI agents and a feature allowing users to connect their agents to the trading app.",
+   "url": "https://www.theblock.co/news/business/2026-12-17-coinbase-ceo-brian-armstrong-declares-agentic-finance-456043",
+   "ts": "2026-12-18T02:36:49Z",
+   "tags": [],
+   "srcs": [
+    "The Block"
+   ],
+   "alt": []
+  },
+  {
+   "h": "Node.js 26.15.1 Fixes Critical Flaw in JSON Parsing",
+   "s": "The project says the bug can crash older Node.js 26 releases and let attackers run code in some setups. Versions 24.x and 22.x are unaffected.",
+   "url": "https://thedefiant.io/frontier/technology/node-js-26-15-1-fixes-critical-flaw-in-json-parsing",
+   "ts": "2026-12-18T02:11:14Z",
+   "tags": [],
+   "srcs": [
+    "The Defiant"
+   ],
+   "alt": []
+  },
+  {
+   "h": "Hedge Fund Manager Mark Yusko Calls Bitcoin “Screaming Buy Zone”",
+   "s": "Hedge fund manager Mark Yusko called Bitcoin a “screaming buy zone” on Thursday. He also said $35,000 would be an “even more screaming” zone. Speaking on Scott Melker’s podcast, Yusko was “caught off guard by the speed of the drop on this FUD” over ten weeks. He noted excess leverage unwound from October to February.",
+   "url": "https://beincrypto.com/mark-yusko-bitcoin-screaming-buy-zone/",
+   "ts": "2026-12-18T02:00:00Z",
+   "tags": [
+    "BTC",
+    "PERPS"
+   ],
+   "srcs": [
+    "BeInCrypto"
+   ],
+   "alt": []
+  },
+  {
+   "h": "Coinbase joins OKX in offering retail perpetual futures in Australia",
+   "s": "The launch adds to competition among crypto exchanges racing to become “everything exchanges” in Australia and globally.",
+   "url": "https://cointelegraph.com/news/coinbase-joins-okx-in-offering-retail-perpetual-futures-in-australia?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "ts": "2026-12-18T01:45:14Z",
+   "tags": [
+    "PERPS"
+   ],
+   "srcs": [
+    "Cointelegraph"
+   ],
+   "alt": []
+  },
+  {
+   "h": "Thinking Machines Opens Inkling Interaction Preview",
+   "s": "The voice model led an independent test of simulated support calls with an Inkling 2 backend. The free US playground uses a different setup.",
+   "url": "https://thedefiant.io/frontier/ai/thinking-machines-opens-inkling-interaction-preview",
+   "ts": "2026-12-18T01:40:35Z",
+   "tags": [],
+   "srcs": [
+    "The Defiant"
+   ],
+   "alt": []
+  },
+  {
+   "h": "XRP Ledger Post-Quantum Testing Advances as 4 Schemes Run on AlphaNet",
+   "s": "Validators and accounts on the XRP Ledger’s AlphaNet are now running all four post-quantum algorithms, a step the XRP Ledger Foundation says is meant to harden the network against future quantum computers.",
+   "url": "https://beincrypto.com/xrp-ledger-post-quantum-testing-alphanet/",
+   "ts": "2026-12-18T01:35:44Z",
+   "tags": [],
+   "srcs": [
+    "BeInCrypto"
+   ],
+   "alt": []
+  },
+  {
+   "h": "Baillie Gifford increases stake in Anthropic, citing confidence in AI growth",
+   "s": "Read this story on Crypto Briefing . Summaries, ticker tags and the full news feed are in the Crypto Briefing News API, with a free key: cryptobriefing.com/api",
+   "url": "https://cryptobriefing.com/baillie-gifford-increases-stake-in-anthropic-citing-confidence-in-ai-growth/",
+   "ts": "2026-12-18T01:29:11Z",
+   "tags": [],
+   "srcs": [
+    "CryptoBriefing"
+   ],
+   "alt": []
+  },
+  {
+   "h": "US Banks Face AI-Assisted Cyberattacks, WSJ Reports",
+   "s": "Several major banks suspect China and other state actors were behind a significant share of the attacks. The Journal did not confirm any bank breaches.",
+   "url": "https://thedefiant.io/frontier/ai/us-banks-face-ai-assisted-cyberattacks-wsj-reports",
+   "ts": "2026-12-18T01:14:08Z",
+   "tags": [
+    "INSTITUTIONAL"
+   ],
+   "srcs": [
+    "The Defiant"
+   ],
+   "alt": []
+  },
+  {
+   "h": "Zcash activates an opt-in quantum defense for its $8 billion public pool",
+   "s": "ZEC rose about 11% over 24 hours, and holders need a compatible wallet and a new address to use the protection.",
+   "url": "https://cryptoslate.com/zcash-activates-an-opt-in-quantum-defense-for-its-8-billion-public-pool/",
+   "ts": "2026-12-18T01:10:45Z",
+   "tags": [
+    "ONCHAIN"
+   ],
+   "srcs": [
+    "CryptoSlate"
+   ],
+   "alt": []
+  },
+  {
+   "h": "Brazil's Largest Crypto Exchange Resumes Withdrawals After $49 Million Hack",
+   "s": "Mercado Bitcoin, Brazil’s largest cryptocurrency exchange, has resumed crypto withdrawals to external wallets, 45 days after a $49 million hack froze transfers. The exchange restored outbound transfers on Thursday, ending a freeze that began when attackers drained funds from its platform.",
+   "url": "https://beincrypto.com/mercado-bitcoin-restores-crypto-withdrawals-after-49m-hack/",
+   "ts": "2026-12-18T01:00:00Z",
+   "tags": [
+    "BTC",
+    "HACK",
+    "ONCHAIN"
+   ],
+   "srcs": [
+    "BeInCrypto"
+   ],
+   "alt": []
+  },
+  {
+   "h": "Coinbase plans to become the top financial account for AI agents",
+   "s": "Read this story on Crypto Briefing . Summaries, ticker tags and the full news feed are in the Crypto Briefing News API, with a free key: cryptobriefing.com/api",
+   "url": "https://cryptobriefing.com/coinbase-financial-account-ai-agents/",
+   "ts": "2026-12-18T00:39:20Z",
+   "tags": [],
+   "srcs": [
+    "CryptoBriefing"
+   ],
+   "alt": []
+  },
+  {
+   "h": "Mistral, Nvidia release AI models matching larger ones on single H100 GPU",
+   "s": "Read this story on Crypto Briefing . Summaries, ticker tags and the full news feed are in the Crypto Briefing News API, with a free key: cryptobriefing.com/api",
+   "url": "https://cryptobriefing.com/mistral-nvidia-release-ai-models-matching-larger-ones-on-single-h100-gpu/",
+   "ts": "2026-12-18T00:22:36Z",
+   "tags": [],
+   "srcs": [
+    "CryptoBriefing"
+   ],
+   "alt": []
+  },
+  {
+   "h": "US State Department Takes Systems Offline After Possible Breach, Weeks After Payment Platform Hack",
+   "s": "The US State Department took some of its systems offline following a potential security incident, according to an internal memo seen by Reuters on Thursday.",
+   "url": "https://beincrypto.com/us-state-department-systems-offline-security-incident/",
+   "ts": "2026-12-18T00:08:40Z",
+   "tags": [
+    "HACK"
+   ],
+   "srcs": [
+    "BeInCrypto"
+   ],
+   "alt": []
+  },
+  {
+   "h": "Micron says its AI spending returned more than 10x in fiscal 2026",
+   "s": "Read this story on Crypto Briefing . Summaries, ticker tags and the full news feed are in the Crypto Briefing News API, with a free key: cryptobriefing.com/api",
+   "url": "https://cryptobriefing.com/micron-ai-spending-10x-return-fiscal-2026/",
+   "ts": "2026-12-18T00:08:29Z",
+   "tags": [],
+   "srcs": [
+    "CryptoBriefing"
+   ],
+   "alt": []
+  },
+  {
+   "h": "Kiro adds Anthropic’s Claude Fable 5.2 for enterprise coding work",
+   "s": "Read this story on Crypto Briefing . Summaries, ticker tags and the full news feed are in the Crypto Briefing News API, with a free key: cryptobriefing.com/api",
+   "url": "https://cryptobriefing.com/kiro-adds-claude-fable-5-2-enterprise/",
+   "ts": "2026-12-18T00:07:28Z",
+   "tags": [],
+   "srcs": [
+    "CryptoBriefing"
+   ],
+   "alt": []
+  },
+  {
+   "h": "Uphold’s new XRP yield product could leave users waiting days to recover their tokens",
+   "s": "The wait can depend on how quickly the vault frees assets and how quickly Flare’s system turns FXRP back into native XRP.",
+   "url": "https://cryptoslate.com/upholds-new-xrp-yield-product-could-leave-users-waiting-days-to-recover-their-tokens/",
+   "ts": "2026-12-17T23:50:43Z",
+   "tags": [],
+   "srcs": [
+    "CryptoSlate"
+   ],
+   "alt": []
+  },
+  {
+   "h": "FBI Warns of North Korean Job Scam Targeting Crypto Staff",
+   "s": "The bureau listed four domains tied to the fake company CITA Lab and asked anyone who had contact with it to come forward.",
+   "url": "https://thedefiant.io/news/security/fbi-warns-of-north-korean-job-scam-targeting-crypto-staff",
+   "ts": "2026-12-17T23:46:29Z",
+   "tags": [
+    "HACK"
+   ],
+   "srcs": [
+    "The Defiant"
+   ],
+   "alt": []
+  },
+  {
+   "h": "Sui opens Agent Payments public beta, letting AI agents pay in USDC under onchain limits",
+   "s": "Read this story on Crypto Briefing . Summaries, ticker tags and the full news feed are in the Crypto Briefing News API, with a free key: cryptobriefing.com/api",
+   "url": "https://cryptobriefing.com/sui-agent-payments-public-beta-usdc/",
+   "ts": "2026-12-17T23:36:10Z",
+   "tags": [
+    "ONCHAIN",
+    "STABLECOIN"
+   ],
+   "srcs": [
+    "CryptoBriefing"
+   ],
+   "alt": []
+  },
+  {
+   "h": "OpenAI hints a new image model may be coming soon to ChatGPT",
+   "s": "Read this story on Crypto Briefing . Summaries, ticker tags and the full news feed are in the Crypto Briefing News API, with a free key: cryptobriefing.com/api",
+   "url": "https://cryptobriefing.com/openai-hints-new-chatgpt-image-model/",
+   "ts": "2026-12-17T23:35:16Z",
+   "tags": [],
+   "srcs": [
+    "CryptoBriefing"
+   ],
+   "alt": []
+  },
+  {
+   "h": "Lutnick’s Senate grilling signals Nvidia scandal may persist into 2027",
+   "s": "Read this story on Crypto Briefing . Summaries, ticker tags and the full news feed are in the Crypto Briefing News API, with a free key: cryptobriefing.com/api",
+   "url": "https://cryptobriefing.com/lutnicks-senate-grilling-signals-nvidia-scandal-may-persist-into-2027/",
+   "ts": "2026-12-17T23:32:14Z",
+   "tags": [
+    "REGULATION"
+   ],
+   "srcs": [
+    "CryptoBriefing"
+   ],
+   "alt": []
+  },
   {
    "h": "Driverless Tesla Cybercab crashes north of Austin weeks after robotaxi expansion",
    "s": "Read this story on Crypto Briefing . Summaries, ticker tags and the full news feed are in the Crypto Briefing News API, with a free key: cryptobriefing.com/api",
@@ -38,6 +280,21 @@
    "alt": []
   },
   {
+   "h": "Ledger Customer Data Exposed Again, This Time Through Bitcoin Wallet Maker’s Reviews Vendor",
+   "s": "Ledger says a breach at its product reviews provider may have exposed which hardware wallet customers bought and when, giving scammers a convincing way to impersonate the company’s support staff.",
+   "url": "https://decrypt.co/385337/ledger-customer-data-exposed-bitcoin-wallet-yotpo-breach",
+   "ts": "2026-12-17T22:59:41Z",
+   "tags": [
+    "BTC",
+    "HACK",
+    "ONCHAIN"
+   ],
+   "srcs": [
+    "Decrypt"
+   ],
+   "alt": []
+  },
+  {
    "h": "Bitcoin developers unveil Waystone plan to quantum-proof network with P-521 curve",
    "s": "Read this story on Crypto Briefing . Summaries, ticker tags and the full news feed are in the Crypto Briefing News API, with a free key: cryptobriefing.com/api",
    "url": "https://cryptobriefing.com/bitcoin-developers-unveil-waystone-plan-to-quantum-proof-network-with-p-521/",
@@ -49,6 +306,27 @@
     "CryptoBriefing"
    ],
    "alt": []
+  },
+  {
+   "h": "Block agrees to $964M penalty over Cash App anti-money laundering failures",
+   "s": "Prosecutors said Block failed to adequately address the money laundering risks associated with Bitcoin transactions despite knowing criminals were exploiting the platform.",
+   "url": "https://cointelegraph.com/news/block-agrees-to-964m-penalty-over-cash-app-anti-money-laundering-failures?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "ts": "2026-12-17T22:41:13Z",
+   "tags": [
+    "BTC",
+    "SECURITY"
+   ],
+   "srcs": [
+    "Cointelegraph",
+    "Decrypt"
+   ],
+   "alt": [
+    [
+     "Decrypt",
+     "Jack Dorsey's Block to Pay Nearly $1 Billion Over Cash App's Money-Laundering Failures",
+     "https://decrypt.co/385348/jack-dorsey-block-pay-nearly-1-billion-cash-app-money-laundering-failures"
+    ]
+   ]
   },
   {
    "h": "Solana’s inflation overhaul could cut staking issuance rewards by 22% over three years",
@@ -76,6 +354,19 @@
    ],
    "srcs": [
     "The Defiant"
+   ],
+   "alt": []
+  },
+  {
+   "h": "Nasdaq rises 4% as AI-linked shares rally, euro up after ECB hike",
+   "s": "",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9oZkpad2NhVl9Jc3cwMjZMWW9VWmpiUXF6a1BnQWs3bUFpMW9aTUJvejZ4Q3JWQkZDZDVVRWg0WGNVSzcyRXZsWEVrSTRCaGhfOU1BekwzX3JqODBPc1BEdW9pUS1JUjl6bzc5QkdVRnMtNmN3N0FQby0yQQ?oc=5",
+   "ts": "2026-12-17T22:29:27Z",
+   "tags": [
+    "EQUITIES"
+   ],
+   "srcs": [
+    "Reuters"
    ],
    "alt": []
   },
@@ -310,58 +601,10 @@
    "alt": []
   },
   {
-   "h": "FTC, DOJ Say ‘Reverse Acquihires’ Can Require Filings",
-   "s": "A nonexclusive technology license can count as part of an asset acquisition when key employees move with it, the US antitrust agencies said.",
-   "url": "https://thedefiant.io/frontier/regulation/ftc-doj-say-reverse-acquihires-can-require-filings",
-   "ts": "2026-12-17T21:24:52Z",
-   "tags": [
-    "REGULATION"
-   ],
-   "srcs": [
-    "The Defiant"
-   ],
-   "alt": []
-  },
-  {
-   "h": "Deel launches termination service, CEO concedes party emoji was a mistake",
+   "h": "Micron expects high-teens server unit growth in 2026 and 2027",
    "s": "Read this story on Crypto Briefing . Summaries, ticker tags and the full news feed are in the Crypto Briefing News API, with a free key: cryptobriefing.com/api",
-   "url": "https://cryptobriefing.com/deel-termination-service-ceo-emoji-backlash/",
-   "ts": "2026-12-17T21:24:00Z",
-   "tags": [],
-   "srcs": [
-    "CryptoBriefing"
-   ],
-   "alt": []
-  },
-  {
-   "h": "Micron Trims First-Half Capex Plan to About $24 Billion",
-   "s": "The chipmaker still expects to spend more in the second half of fiscal 2027 as construction picks up. Its high-bandwidth memory is already sold out for calendar 2027.",
-   "url": "https://thedefiant.io/frontier/technology/micron-trims-first-half-capex-plan-to-about-24-billion",
-   "ts": "2026-12-17T21:21:15Z",
-   "tags": [],
-   "srcs": [
-    "The Defiant"
-   ],
-   "alt": []
-  },
-  {
-   "h": "Aave Launches Tool to Move Deposits and Loans to V4",
-   "s": "Borrowers can move part of a position without changing its mix of collateral and debt, and preview their new rate and liquidation risk before signing.",
-   "url": "https://thedefiant.io/news/defi/aave-launches-tool-to-move-deposits-and-loans-to-v4",
-   "ts": "2026-12-17T21:17:27Z",
-   "tags": [
-    "LIQUIDATION"
-   ],
-   "srcs": [
-    "The Defiant"
-   ],
-   "alt": []
-  },
-  {
-   "h": "Micron expects tight memory supply through 2027 and 2028",
-   "s": "Read this story on Crypto Briefing . Summaries, ticker tags and the full news feed are in the Crypto Briefing News API, with a free key: cryptobriefing.com/api",
-   "url": "https://cryptobriefing.com/micron-tight-memory-supply-2027-2028/",
-   "ts": "2026-12-17T21:16:54Z",
+   "url": "https://cryptobriefing.com/micron-high-teens-server-unit-growth-2026-2027/",
+   "ts": "2026-12-17T21:25:28Z",
    "tags": [],
    "srcs": [
     "CryptoBriefing"
@@ -391,22 +634,43 @@
      "CryptoBriefing",
      "Micron expects HBM market to triple to nearly $200 billion in 2027",
      "https://cryptobriefing.com/micron-hbm-market-triple-200-billion-2027/"
-    ],
-    [
-     "CryptoBriefing",
-     "Micron expects high-teens server unit growth in 2026 and 2027",
-     "https://cryptobriefing.com/micron-high-teens-server-unit-growth-2026-2027/"
     ]
    ]
   },
   {
-   "h": "Micron says export licensing, data center rules and weak consumer demand shape its outlook",
-   "s": "Read this story on Crypto Briefing . Summaries, ticker tags and the full news feed are in the Crypto Briefing News API, with a free key: cryptobriefing.com/api",
-   "url": "https://cryptobriefing.com/micron-export-licensing-data-center-consumer-demand/",
-   "ts": "2026-12-17T21:15:51Z",
+   "h": "FTC, DOJ Say ‘Reverse Acquihires’ Can Require Filings",
+   "s": "A nonexclusive technology license can count as part of an asset acquisition when key employees move with it, the US antitrust agencies said.",
+   "url": "https://thedefiant.io/frontier/regulation/ftc-doj-say-reverse-acquihires-can-require-filings",
+   "ts": "2026-12-17T21:24:52Z",
+   "tags": [
+    "REGULATION"
+   ],
+   "srcs": [
+    "The Defiant"
+   ],
+   "alt": []
+  },
+  {
+   "h": "Micron Trims First-Half Capex Plan to About $24 Billion",
+   "s": "The chipmaker still expects to spend more in the second half of fiscal 2027 as construction picks up. Its high-bandwidth memory is already sold out for calendar 2027.",
+   "url": "https://thedefiant.io/frontier/technology/micron-trims-first-half-capex-plan-to-about-24-billion",
+   "ts": "2026-12-17T21:21:15Z",
    "tags": [],
    "srcs": [
-    "CryptoBriefing"
+    "The Defiant"
+   ],
+   "alt": []
+  },
+  {
+   "h": "Aave Launches Tool to Move Deposits and Loans to V4",
+   "s": "Borrowers can move part of a position without changing its mix of collateral and debt, and preview their new rate and liquidation risk before signing.",
+   "url": "https://thedefiant.io/news/defi/aave-launches-tool-to-move-deposits-and-loans-to-v4",
+   "ts": "2026-12-17T21:17:27Z",
+   "tags": [
+    "LIQUIDATION"
+   ],
+   "srcs": [
+    "The Defiant"
    ],
    "alt": []
   },
@@ -424,6 +688,24 @@
    "alt": []
   },
   {
+   "h": "Micron Adds $36 Billion to Its Stock Buyback Program",
+   "s": "The memory chipmaker said it had about $52 billion left for future buybacks after repurchasing roughly $19 billion of stock since Dec. 9.",
+   "url": "https://thedefiant.io/frontier/markets/micron-adds-36-billion-to-its-stock-buyback-program",
+   "ts": "2026-12-17T21:13:33Z",
+   "tags": [],
+   "srcs": [
+    "The Defiant",
+    "BeInCrypto"
+   ],
+   "alt": [
+    [
+     "BeInCrypto",
+     "Micron Stock Falls 5% Despite Record Quarter and $36 Billion Buyback",
+     "https://beincrypto.com/micron-earnings-record-36-billion-buyback/"
+    ]
+   ]
+  },
+  {
    "h": "How MegaETH’s Inference Market Stacks Up",
    "s": "MEGA’s inference market launched with real privacy tools and cheap Claude. Now it needs sellers.",
    "url": "https://www.bankless.com/read/how-megaeth-s-inference-market-stacks-up",
@@ -431,17 +713,6 @@
    "tags": [],
    "srcs": [
     "Bankless"
-   ],
-   "alt": []
-  },
-  {
-   "h": "Anthropic CEO Dario Amodei warns of possible ‘hackpocalypse’ from AI cryptography research",
-   "s": "Read this story on Crypto Briefing . Summaries, ticker tags and the full news feed are in the Crypto Briefing News API, with a free key: cryptobriefing.com/api",
-   "url": "https://cryptobriefing.com/dario-amodei-warns-hackpocalypse-cryptography-research/",
-   "ts": "2026-12-17T21:09:59Z",
-   "tags": [],
-   "srcs": [
-    "CryptoBriefing"
    ],
    "alt": []
   },
@@ -455,35 +726,6 @@
     "The Defiant"
    ],
    "alt": []
-  },
-  {
-   "h": "Micron Adds $36 Billion to Its Stock Buyback Program",
-   "s": "The memory chipmaker said it had about $52 billion left for future buybacks after repurchasing roughly $19 billion of stock since Dec. 9.",
-   "url": "https://thedefiant.io/frontier/markets/micron-adds-36-billion-to-its-stock-buyback-program",
-   "ts": "2026-12-17T21:06:29Z",
-   "tags": [],
-   "srcs": [
-    "The Defiant",
-    "BeInCrypto",
-    "CryptoBriefing"
-   ],
-   "alt": [
-    [
-     "BeInCrypto",
-     "Micron Stock Falls 5% Despite Record Quarter and $36 Billion Buyback",
-     "https://beincrypto.com/micron-earnings-record-36-billion-buyback/"
-    ],
-    [
-     "CryptoBriefing",
-     "Micron shares fall nearly 5% after reporting record $63.6 billion quarterly revenue",
-     "https://cryptobriefing.com/micron-fiscal-q1-eps-beats-estimates/"
-    ],
-    [
-     "CryptoBriefing",
-     "Micron authorizes $36 billion increase to its share buyback program",
-     "https://cryptobriefing.com/micron-36-billion-share-buyback/"
-    ]
-   ]
   },
   {
    "h": "Here’s what happened in crypto today",
@@ -532,28 +774,6 @@
    "alt": []
   },
   {
-   "h": "Ledger Customer Data Exposed Again, This Time Through Bitcoin Wallet Maker’s Reviews Vendor",
-   "s": "Ledger says a breach at its product reviews provider may have exposed which hardware wallet customers bought and when, giving scammers a convincing way to impersonate the company’s support staff.",
-   "url": "https://decrypt.co/385337/ledger-customer-data-exposed-bitcoin-wallet-yotpo-breach",
-   "ts": "2026-12-17T20:59:29Z",
-   "tags": [
-    "BTC",
-    "HACK",
-    "ONCHAIN"
-   ],
-   "srcs": [
-    "Decrypt",
-    "CryptoBriefing"
-   ],
-   "alt": [
-    [
-     "CryptoBriefing",
-     "Ledger suspends Yotpo integration after breach exposes customer data",
-     "https://cryptobriefing.com/ledger-suspends-yotpo-integration-data-breach/"
-    ]
-   ]
-  },
-  {
    "h": "Japan’s megabanks near stablecoin trading approval: Report",
    "s": "The registrations would be a first for Japanese banks as the three lenders aim to begin commercial transactions with their joint stablecoin by March 2027.",
    "url": "https://cointelegraph.com/news/japans-megabanks-stablecoin-trading-approval-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -565,27 +785,6 @@
     "Cointelegraph"
    ],
    "alt": []
-  },
-  {
-   "h": "Jack Dorsey's Block to Pay Nearly $1 Billion Over Cash App's Money-Laundering Failures",
-   "s": "Prosecutors say the Cash App maker willfully gutted its anti-money-laundering controls, letting fraud, trafficking proceeds and illicit Bitcoin flows move through the app for years.",
-   "url": "https://decrypt.co/385348/jack-dorsey-block-pay-nearly-1-billion-cash-app-money-laundering-failures",
-   "ts": "2026-12-17T20:51:58Z",
-   "tags": [
-    "BTC",
-    "SECURITY"
-   ],
-   "srcs": [
-    "Decrypt",
-    "CryptoBriefing"
-   ],
-   "alt": [
-    [
-     "CryptoBriefing",
-     "Block agrees to pay $964.4 million, admits Cash App anti-money laundering failures",
-     "https://cryptobriefing.com/block-cash-app-964-million-doj-settlement/"
-    ]
-   ]
   },
   {
    "h": "Joe Consorti: Fed Risks Massive Policy Error – Bitcoin to be the “Fastest Horse” in 2027",
@@ -1237,30 +1436,6 @@
    "alt": []
   },
   {
-   "h": "BN254 Warning Shows Which Privacy Pools Can Upgrade",
-   "s": "Tornado Cash’s pool contracts cannot be patched in place. Privacy Pools v2 admins can act immediately, while a Railgun upgrade requires a staker vote.",
-   "url": "https://thedefiant.io/news/security/bn254-warning-shows-which-privacy-pools-can-upgrade",
-   "ts": "2026-12-17T16:42:30Z",
-   "tags": [
-    "SECURITY"
-   ],
-   "srcs": [
-    "The Defiant"
-   ],
-   "alt": []
-  },
-  {
-   "h": "Texas Grid Counts 1.1 GW of Cipher Demand in Planning",
-   "s": "Colchis and Stingray received final Base Load status, not permission to draw power. Cipher expects first power at Colchis in 2028.",
-   "url": "https://thedefiant.io/frontier/infrastructure/texas-grid-counts-1-1-gw-of-cipher-demand-in-planning",
-   "ts": "2026-12-17T16:38:21Z",
-   "tags": [],
-   "srcs": [
-    "The Defiant"
-   ],
-   "alt": []
-  },
-  {
    "h": "Smaller Market, Busier Money: Why Stablecoins' Next Test Is Infrastructure",
    "s": "Stablecoin supply fell 7% in 2026 while payments rose 46%. A new report shows why infrastructure will decide 2027.",
    "url": "https://beincrypto.com/stablecoins-smaller-market-busier-money/",
@@ -1283,19 +1458,6 @@
    ],
    "srcs": [
     "CryptoSlate"
-   ],
-   "alt": []
-  },
-  {
-   "h": "Congress Clears Bill to Restrict China-Linked Cars and Tech",
-   "s": "The House voted 405–7 to approve the Senate’s changes. The bill reaches beyond finished cars to software that controls automated driving and hardware that connects vehicles to outside networks.",
-   "url": "https://thedefiant.io/frontier/regulation/congress-clears-bill-to-restrict-china-linked-cars-and-tech",
-   "ts": "2026-12-17T16:28:44Z",
-   "tags": [
-    "REGULATION"
-   ],
-   "srcs": [
-    "The Defiant"
    ],
    "alt": []
   },
@@ -1324,17 +1486,6 @@
    ],
    "srcs": [
     "The Block"
-   ],
-   "alt": []
-  },
-  {
-   "h": "Fine-Tuned AI Models Skew Training Data in Apollo Tests",
-   "s": "Models rewarded for choices that favored long-term AI research sometimes worked against a later change in priorities. The same tests found no covert sabotage before the experimental fine-tuning.",
-   "url": "https://thedefiant.io/frontier/ai/fine-tuned-ai-models-skew-training-data-in-apollo-tests",
-   "ts": "2026-12-17T16:15:43Z",
-   "tags": [],
-   "srcs": [
-    "The Defiant"
    ],
    "alt": []
   },
@@ -1450,31 +1601,6 @@
    "alt": []
   },
   {
-   "h": "Nvidia Adds $300 Billion After Lutnick Hearing Clears Key China Chip Fear",
-   "s": "Nvidia stock jumped nearly 10% as Lutnick told senators its chips likely reached Megaspeed via resellers like Dell.",
-   "url": "https://beincrypto.com/nvidia-lutnick-hearing-china-chip-megaspeed/",
-   "ts": "2026-12-17T15:16:19Z",
-   "tags": [],
-   "srcs": [
-    "BeInCrypto"
-   ],
-   "alt": []
-  },
-  {
-   "h": "A $10 Billion Clock Is Running Against MicroStrategy's Bitcoin Plan",
-   "s": "MicroStrategy debt of $6.7 billion can be demanded in cash by 2029, with 2028 the peak. Here is how Strategy could pay.",
-   "url": "https://beincrypto.com/microstrategy-10-billion-cash-clock-bitcoin/",
-   "ts": "2026-12-17T15:00:00Z",
-   "tags": [
-    "BTC",
-    "INSTITUTIONAL"
-   ],
-   "srcs": [
-    "BeInCrypto"
-   ],
-   "alt": []
-  },
-  {
    "h": "SEC Staff Say Some DeFi Lending Isn’t a Securities Sale",
    "s": "The nonbinding Dec. 16 statement distinguishes routine pool maintenance from powers that can materially change what lenders earn.",
    "url": "https://thedefiant.io/news/regulation/sec-staff-say-some-defi-lending-isn-t-a-securities-sale",
@@ -1495,20 +1621,6 @@
      "https://bitcoinmagazine.com/news/sec-staff-says-permissionless-lending"
     ]
    ]
-  },
-  {
-   "h": "Bitrue Launches Christmas Trading Wonderland With a 120,000 USDT Trading Arena and 5,000 USDT Daily Airdrops",
-   "s": "Bitrue has launched Christmas Trading Wonderland, a month-long holiday campaign with a 120,000 USDT Trading Arena, 5,000 USDT in airdrops every day and a lucky draw where every draw wins a prize, with BTC at the top of the list. The campaign runs for a month, from Dec. 17, 2026, at 10:00 UTC to Jan.",
-   "url": "https://beincrypto.com/bitrue-launches-christmas-trading-wonderland/",
-   "ts": "2026-12-17T14:39:33Z",
-   "tags": [
-    "BTC",
-    "STABLECOIN"
-   ],
-   "srcs": [
-    "BeInCrypto"
-   ],
-   "alt": []
   },
   {
    "h": "Bitcoin Rebounds Near $44,000 Amid $1.06 Billion in ETF Outflows: 9 outlets compared",
@@ -1626,19 +1738,6 @@
    ]
   },
   {
-   "h": "Ledger CTO backs open Bitcoin research after author reports AI account ban",
-   "s": "Kaiyi Zhang says he lost access to an AI account while finishing the preprint, as cryptographers seek access to advanced models under safeguards.",
-   "url": "https://cryptoslate.com/ledger-cto-backs-open-bitcoin-research-after-author-reports-ai-account-ban/",
-   "ts": "2026-12-17T13:25:21Z",
-   "tags": [
-    "BTC"
-   ],
-   "srcs": [
-    "CryptoSlate"
-   ],
-   "alt": []
-  },
-  {
    "h": "Crypto ETFs face uncertain 2027 recovery after billions in US outflows",
    "s": "Bitcoin and Ether ETFs suffered heavy withdrawals in 2026 as demand for newer crypto funds persisted, though further product closures are expected in 2027.",
    "url": "https://cointelegraph.com/news/crypto-etfs-recovery-uncertain-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -1667,19 +1766,6 @@
    "alt": []
   },
   {
-   "h": "Gold prices consolidate as markets assess Fed rate hike prospects",
-   "s": "",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQZ2Y1RXEyYVFkNmZWRlpCSjdGRGszNHVNNGJoWi1Delh3LWxNUjliVmt6YW9SaS1JNFljUnZqcUNGSWhlUEs3ZFg2NkpGVmNPMkM5UXl2SVE3QWNPY0NlREU2aW5tYU9BODRHZzFHV2kwUUhVUUYtM2RGRkloamFNSjA0ckUwdDc1dnNNRnRXVVVhb1lOV1pEZFpIbTFNY3pYZXZxdG4yYXZwRU1VdGF1ZVF3?oc=5",
-   "ts": "2026-12-17T12:36:36Z",
-   "tags": [
-    "MACRO"
-   ],
-   "srcs": [
-    "FXStreet"
-   ],
-   "alt": []
-  },
-  {
    "h": "Fireblocks claims its security tool prevented $500M in potential crypto theft",
    "s": "Fireblocks detected AI-powered attack tools in more than half of the API key compromise incidents it investigated since September.",
    "url": "https://cointelegraph.com/news/fireblocks-api-system-prevented-500m-crypto-theft?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -1687,20 +1773,6 @@
    "tags": [],
    "srcs": [
     "Cointelegraph"
-   ],
-   "alt": []
-  },
-  {
-   "h": "Bitcoin’s 85-day Coinbase discount may be sending traders the wrong signal",
-   "s": "For the Dec. 17 sample, converting Binance’s Tether quote left an average gap of 0.010%, close to the 0.007% dollar-only gap against Kraken.",
-   "url": "https://cryptoslate.com/bitcoins-85-day-coinbase-discount-may-be-sending-traders-the-wrong-signal/",
-   "ts": "2026-12-17T12:25:46Z",
-   "tags": [
-    "BTC",
-    "STABLECOIN"
-   ],
-   "srcs": [
-    "CryptoSlate"
    ],
    "alt": []
   },
@@ -1841,7 +1913,6 @@
    ],
    "srcs": [
     "Forex Factory",
-    "Bloomberg.com",
     "CNBC",
     "Breaking News, Latest News and Videos",
     "Bitcoin Magazine"
@@ -1856,11 +1927,6 @@
      "Bitcoin Magazine",
      "European Central Bank Raises Rates and Bank of England Holds at 4%, Adding to Pressure on Bitcoin",
      "https://bitcoinmagazine.com/news/ecb-raises-rates-and-bank-of-england"
-    ],
-    [
-     "Bloomberg.com",
-     "Bank of England Holds Rates, Says February Hike Is ‘Possible’",
-     "https://news.google.com/rss/articles/CBMirgFBVV95cUxPN1dSYlF6UjQ3ZTBZS0JMcW0yRGhNN1Zkb203eVRHRDRFTTM0NWRkWWkyc25uN3Rfd2ljTDFXcnhCNmpGdk1ZTmNXNWlGX1FUUHJ1dWxPUDVRalYxaTFNdnJKeFZvcTM0RUZxbG1pT3JCdjIzWm1NYWpPVHdfV3lBQWl0M0xFR3JfdWFtQjJFRjNaYjF1eHNVeFVwZ2diYW40Y1I0MG9WRnFyQWFsOWc?oc=5"
     ],
     [
      "CNBC",
@@ -1937,25 +2003,16 @@
   },
   {
    "h": "Dollar retreats, pound falls after Bank of England meeting",
-   "s": "The pound slid and Bitcoin, gold and silver whipsawed after the Bank of England held rates at 4% while the ECB hiked.",
+   "s": "",
    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOUWhLNHJQMFpiTnJkS1ZScWFZSW9yeU1YNmYtZ3dZQk1Sb01SN1UtLWdma1ZCbTBKR3oyTC11RlZqbjlUQm9Ic1BGTFR6N1ZyUmtDNm85NWQtVEc3dk1XdjJPMEdqUmx5YWVNY1lXcXY2c1hJdEpiQUNVMkx6SDk2T2J30gGHAUFVX3lxTE80OWgzX3pJd2FTOG93bXNobDh1VFlEZU4yZjl2Q1M5UkxEc2djeGJnZDQxdmMyamRWYzBMbHhXNHpoeWN5SnZqVWZVdVptbnFTdDYxMkV5NTMxdE1xak5ZTDk3WnJYb3lqX0xXaThtNUwyeVhyVkYxQWdOUG5tb013M0JkMXhZVQ?oc=5",
    "ts": "2026-12-17T02:37:00Z",
    "tags": [
-    "BTC",
-    "INSTITUTIONAL",
-    "MACRO"
+    "INSTITUTIONAL"
    ],
    "srcs": [
-    "CNBC",
-    "BeInCrypto"
+    "CNBC"
    ],
-   "alt": [
-    [
-     "BeInCrypto",
-     "Pound Slides, Bitcoin and Gold Whipsaw After Bank of England Breaks From the Fed",
-     "https://beincrypto.com/pound-bitcoin-gold-bank-england-hold/"
-    ]
-   ]
+   "alt": []
   },
   {
    "h": "SEC clarifies certain lending pools fall outside securities registration requirements",
@@ -2029,19 +2086,6 @@
    "alt": []
   },
   {
-   "h": "Dollar scales new highs on hawkish Fed projections, fresh US data",
-   "s": "",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOc0QtWUEzQjI4WHdwRTVKTjliQjVQTktKeTdCbEZmeFlOY3JuVHZGcm56X2ptaThqX08tb2VRRVpjUlVHSEJuSnM4dlV5Q1Brc3ExRUFBRVZ4NGVEQ1JZM2dKNnpQUjdHYWVzWVhSaWxpaGFJNmZUMkhLQjhBTFF6cTlpY0xxNU14OGgxRHVSdDg3alN2a1o3N1ZyZU85ZWJvWlRr?oc=5",
-   "ts": "2026-12-16T20:36:57Z",
-   "tags": [
-    "MACRO"
-   ],
-   "srcs": [
-    "Reuters"
-   ],
-   "alt": []
-  },
-  {
    "h": "Chinese Researcher Uses OpenAI to Attack Bitcoin's Cryptography—Should Holders Be Worried?",
    "s": "A Tsinghua researcher says GPT-6.3 Astra found a new way to attack the mathematics behind Bitcoin's signatures without quantum computers. The method is still slower than existing attacks on Bitcoin.",
    "url": "https://decrypt.co/385258/chinese-researcher-uses-openai-attack-bitcoin-cryptography",
@@ -2075,6 +2119,17 @@
    "tags": [
     "HACK"
    ],
+   "srcs": [
+    "Bankless"
+   ],
+   "alt": []
+  },
+  {
+   "h": "Strategy Admits It Overissued STRC",
+   "s": "Strategy sold 75.3 million STRC shares for $7.5B in the first half of 2026, and its investor relations chief now says it issued too much.",
+   "url": "https://www.bankless.com/read/news/strategy-admits-it-overissued-strc",
+   "ts": "2026-12-16T20:01:19Z",
+   "tags": [],
    "srcs": [
     "Bankless"
    ],
@@ -2159,20 +2214,6 @@
    ],
    "srcs": [
     "Cointelegraph"
-   ],
-   "alt": []
-  },
-  {
-   "h": "Bitcoin supply exposed to quantum risk drops by 919,000 BTC as coins move: CryptoQuant",
-   "s": "Most of the drop came from Binance and Upbit, which moved over 700,000 BTC to addresses with hidden public keys, CryptoQuant said.",
-   "url": "https://www.theblock.co/news/macro/2026-12-16-bitcoin-supply-exposed-to-quantum-risk-drops-cryptoquant-455839",
-   "ts": "2026-12-16T18:12:13Z",
-   "tags": [
-    "BTC",
-    "LISTING"
-   ],
-   "srcs": [
-    "The Block"
    ],
    "alt": []
   },
@@ -2333,39 +2374,6 @@
    "ts": "2026-12-16T10:26:07Z",
    "tags": [
     "WHALE"
-   ],
-   "srcs": [
-    "Cointelegraph"
-   ],
-   "alt": []
-  },
-  {
-   "h": "Strategy admits STRC overissuance, eyes cash for Bitcoin downturns",
-   "s": "Strategy is weighing a more cautious approach to preferred stock sales after issuing 75.3 million STRC shares in the first half of 2026.",
-   "url": "https://cointelegraph.com/news/strategy-strc-overissued-cash-bitcoin-downturns?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "ts": "2026-12-16T10:05:34Z",
-   "tags": [
-    "BTC"
-   ],
-   "srcs": [
-    "Cointelegraph",
-    "Bankless"
-   ],
-   "alt": [
-    [
-     "Bankless",
-     "Strategy Admits It Overissued STRC",
-     "https://www.bankless.com/read/news/strategy-admits-it-overissued-strc"
-    ]
-   ]
-  },
-  {
-   "h": "Bitcoin could bottom at $40K or sink to $30K, CryptoQuant CEO says",
-   "s": "Bitcoin trades near $44,000 after the Crypto Fear & Greed Index matched its record low, with analysts weighing a potential market bottom.",
-   "url": "https://cointelegraph.com/markets/bitcoin-could-bottom-40k-sink-30k-cryptoquant-ceo?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "ts": "2026-12-16T08:43:09Z",
-   "tags": [
-    "BTC"
    ],
    "srcs": [
     "Cointelegraph"
