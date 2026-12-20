@@ -1,9 +1,46 @@
 {
- "updated": "2026-12-19T21:41:46.619933Z",
- "newest": "2026-12-19T20:44:56Z",
- "sources_ok": 19,
+ "updated": "2026-12-20T00:01:40.492109Z",
+ "newest": "2026-12-19T23:55:42Z",
+ "sources_ok": 18,
  "sources_total": 21,
  "items": [
+  {
+   "h": "Meta Releases Muse Glimmer 1.5 for Local AI Coding",
+   "s": "The 30-billion-parameter model adds video input and a roughly 1-million-token context window. Fitting that window on consumer hardware depends on how the model is run.",
+   "url": "https://thedefiant.io/frontier/ai/meta-releases-muse-glimmer-1-5-for-local-ai-coding",
+   "ts": "2026-12-19T23:55:42Z",
+   "tags": [],
+   "srcs": [
+    "The Defiant"
+   ],
+   "alt": []
+  },
+  {
+   "h": "France Drops Controversial Crypto Tax Plans From Its 2027 Budget",
+   "s": "France has adopted its 2027 budget without several proposed crypto tax changes, easing concerns for investors holding digital assets and stablecoins across Europe. French crypto investors can still convert their Bitcoin into stablecoins without immediately paying capital gains tax.",
+   "url": "https://beincrypto.com/france-2027-budget-crypto-tax-rules/",
+   "ts": "2026-12-19T22:38:26Z",
+   "tags": [
+    "BTC"
+   ],
+   "srcs": [
+    "BeInCrypto"
+   ],
+   "alt": []
+  },
+  {
+   "h": "Audited DeFi protocols Panoptic and EVAA lose over $1.5 million in separate exploits",
+   "s": "The attacks show the limits of security audits in finding novel vulnerabilities in commonly-used decentralized finance protocols.",
+   "url": "https://www.theblock.co/news/defi/2026-12-19-audited-defi-protocols-panoptic-and-evaa-lose-over-1-5-million-in-separate-exploits-456225",
+   "ts": "2026-12-19T21:47:34Z",
+   "tags": [
+    "ONCHAIN"
+   ],
+   "srcs": [
+    "The Block"
+   ],
+   "alt": []
+  },
   {
    "h": "XRP ETFs Record Their Worst Month. Will Price Drop Lower?",
    "s": "XRP spot ETFs recorded their worst monthly outflows in December, even as the token rebounded toward $0.80 on December 19. The divergence raises questions about institutional demand. US funds have attracted $1.75 billion since launch, but recent flows tell a different story. Why Are XRP ETFs Seeing Record Outflows?",
@@ -20,15 +57,24 @@
    "alt": []
   },
   {
-   "h": "Canton Network Activates Post-Quantum Signing on Mainnet",
-   "s": "Validators had to update their software, but switching signing keys is optional. Canton plans to add post-quantum encryption in 2027.",
-   "url": "https://thedefiant.io/converge/infrastructure/canton-network-activates-post-quantum-signing-on-mainnet",
+   "h": "Canton Network activates post-quantum signatures 11 days after fast-tracking rollout",
+   "s": "Canton holders aren't protected yet: in order to take advantage of the new signatures, they have to move their asssets to a compatible wallet.",
+   "url": "https://www.theblock.co/news/ecosystems/2026-12-19-canton-network-activates-post-quantum-signatures-11-days-after-fast-tracking-rollout-456221",
    "ts": "2026-12-19T20:43:42Z",
-   "tags": [],
+   "tags": [
+    "ONCHAIN"
+   ],
    "srcs": [
+    "The Block",
     "The Defiant"
    ],
-   "alt": []
+   "alt": [
+    [
+     "The Defiant",
+     "Canton Network Activates Post-Quantum Signing on Mainnet",
+     "https://thedefiant.io/converge/infrastructure/canton-network-activates-post-quantum-signing-on-mainnet"
+    ]
+   ]
   },
   {
    "h": "How Solana lost market share even as its tokenized stock trading grew 28-fold",
@@ -161,19 +207,6 @@
    ]
   },
   {
-   "h": "Record quad witching expiry meets a 5.5% Nasdaq rebound that still leaves the index in correction",
-   "s": "",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOZEwwMy1QUnhTeEhKeWpKZGxyN19KQUVjZTl1VFl4X3pNbFpucXNMSzJqenNzY2U0VlI4STlWX1BlWFVCMEUtNTl4bGdPcy1QdjJPdkNMSE4yMmY4SmpUbzRoVzdYLXZpSGxGSGVYa2NUanBHNTlpYW1zLU0yQUNtS2prWk55V3E3eHZTbDFDM2hMeFVCNHN6SE1GMTAyVG5QRk9kOUhFejQwamFqdkdLMUJ6MlJEa0g1OVEwWDMtQ1c?oc=5",
-   "ts": "2026-12-19T15:39:44Z",
-   "tags": [
-    "EQUITIES"
-   ],
-   "srcs": [
-    "Startup Fortune"
-   ],
-   "alt": []
-  },
-  {
    "h": "Could Marco Rubio Be a Better Crypto President Than Trump in 2029?",
    "s": "Marco Rubio is tied for first place in a presidential race he may never enter. A recent NBC News poll put Rubio and Vice President JD Vance at 32% each among Republican respondents. Donors are increasingly pushing the Secretary of State to run in 2028. Yet Bloomberg reported on Friday that Rubio is leaning against",
    "url": "https://beincrypto.com/marco-rubio-better-crypto-president-than-trump/",
@@ -219,19 +252,6 @@
    "tags": [],
    "srcs": [
     "BeInCrypto"
-   ],
-   "alt": []
-  },
-  {
-   "h": "Anthropic Joins the Nasdaq-100 on Monday: Can ANT Stock Clear $140.34?",
-   "s": "",
-   "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQdEFTU0FpQjRGUFgxdm5qZmxSY1pNanh4ZGhYNzB2VE9zcTI4REd0dTVjbm5CaHRKLUhtZnI3cUxQa0tfRmFKRFZ6UjBHOXdOYWZsbmhTa0NCaXJkMllKMmxERnpCQTdVempoZjFGZVcyQzZUUVpldE9lbGJJVng3Q2JwZGFLRXVUN3hBRjkydlo3RW9JZFNla0ROUGlMa2hSaFY5bUQwcnhOY19EZ3UxM3lnZ1VqeWRkRWp5WVNlTGJxNUdUQ1pkVFZEOWFuVmpFTGtHaUF5U1JiSUFvc1FmSlRpcHUxYUJ3RkJ0RGJNSldKYkZQbWpNc213Y2w1Qnh3X19EMEpxVQ?oc=5",
-   "ts": "2026-12-19T12:01:51Z",
-   "tags": [
-    "EQUITIES"
-   ],
-   "srcs": [
-    "TradingKey"
    ],
    "alt": []
   },
@@ -502,6 +522,20 @@
    "tags": [],
    "srcs": [
     "The Defiant"
+   ],
+   "alt": []
+  },
+  {
+   "h": "Binance restricts KuCoin transactions following EU sanctions",
+   "s": "The crypto exchange warned that attempted transactions involving sanctioned entities could trigger compliance reviews and wallet restrictions.",
+   "url": "https://cointelegraph.com/news/binance-restricts-kucoin-transactions-following-eu-sanctions?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "ts": "2026-12-18T22:05:48Z",
+   "tags": [
+    "ONCHAIN",
+    "REGULATION"
+   ],
+   "srcs": [
+    "Cointelegraph"
    ],
    "alt": []
   },
@@ -1046,40 +1080,6 @@
    "alt": []
   },
   {
-   "h": "Binance restricts KuCoin transactions following EU sanctions",
-   "s": "The crypto exchange warned that attempted transactions involving sanctioned entities could trigger compliance reviews and wallet restrictions.",
-   "url": "https://cointelegraph.com/news/binance-restricts-kucoin-transactions-following-eu-sanctions?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "ts": "2026-12-18T18:21:18Z",
-   "tags": [
-    "ONCHAIN",
-    "REGULATION"
-   ],
-   "srcs": [
-    "Cointelegraph",
-    "The Defiant"
-   ],
-   "alt": [
-    [
-     "The Defiant",
-     "Bybit Bars Transfers With KuCoin Global After EU Sanctions",
-     "https://thedefiant.io/news/regulation/bybit-bars-transfers-with-kucoin-global-after-eu-sanctions"
-    ]
-   ]
-  },
-  {
-   "h": "Anthropic Climbs 4% to a Record High as Index Funds Get Ready to Buy Ahead of Its Nasdaq-100 Debut. It’s Up 48% in a Month",
-   "s": "",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQUlZuZldYVU5FdlVLZ0JWLTRwMWRYakVKMFZBTHI1amprSVgxR3F3V3pkZE9IbEZYRUYzX1pXOFYtUTlTakZzTjNZdDZ2TEZGY3VoenFoNDNKZ09fbmo1OXNtTTdNaEtXUTg1WHlTVnhoMFR0YWFYTng0UDRMcjNtbjBsZTg5c29WNWdaaERTNk9VLTYzV1JKZE5ycw?oc=5",
-   "ts": "2026-12-18T18:03:04Z",
-   "tags": [
-    "EQUITIES"
-   ],
-   "srcs": [
-    "Yahoo Finance"
-   ],
-   "alt": []
-  },
-  {
    "h": "Anthropic Hits All-Time High as Wall Street Sinks, Hours Before $18.7 Billion Index Buy",
    "s": "Anthropic stock hits a record $144.24 and a $1.9 trillion value as index funds prepare $18.7 billion in buying.",
    "url": "https://beincrypto.com/anthropic-stock-record-high-nasdaq-100/",
@@ -1272,6 +1272,19 @@
    "alt": []
   },
   {
+   "h": "Atlanta Fed Candidate Drops Out, Bank May Lose 2027 Vote",
+   "s": "",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPSzhJX0c5T3BJVzRmUGszLUprMjZmWS1vaE5FY2Y2VFlXUTUycUVEZkZNOTNBVzBHUHBOMWFJNzVrbUtIR1RVOXpyaTVZVHV3Um5rNV9taFFLdjYyTEJRcGJpNUFLdHluQWg3bGVmc1p0QnBxcnd0OEZMM29hblN3ODdpRjQ4TzU5OVJpWmtMV29LSjZLNDZiS0JMWkpxT2RsX3VIOWY3d1hGZ0ZXckxnRw?oc=5",
+   "ts": "2026-12-18T15:46:18Z",
+   "tags": [
+    "INSTITUTIONAL"
+   ],
+   "srcs": [
+    "Bloomberg.com"
+   ],
+   "alt": []
+  },
+  {
    "h": "Block (XYZ) Charged With Bank Secrecy Act Violation, Agrees to $964 Million Cash App Deal",
    "s": "Bitcoin Magazine Block (XYZ) Charged With Bank Secrecy Act Violation, Agrees to $964 Million Cash App Deal Block (XYZ) was charged with a willful violation of the Bank Secrecy Act at Cash App and agreed to a three-year deferred prosecution agreement with a $964.4 million penalty.",
    "url": "https://bitcoinmagazine.com/news/block-xyz-charged-with-bank-secrecy",
@@ -1299,6 +1312,32 @@
     "CryptoRank"
    ],
    "alt": []
+  },
+  {
+   "h": "The Fed is rethinking how it signals interest rates. What could replace the ‘dot plot’?",
+   "s": "",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQdmRJaW9UUG41RjV1eGVILVQ4UlU2Y1F4ZmNYQVNTbE94dzNsZnJsbGI1d2sxREt3QklGeGJzRDExZlhBOWdlUlhKZlY5eE9mc3ZMa3U2dm5RaWFnXzlZMGtpd0xYOHRFQXRBcXppUExSZWhzVDlCSzRQVWZ6SW1VaTVlek1kcmvSAYwBQVVfeXFMUDBpeFB3bExJMGk0bm1PNkpTZERzQ0lxRHJLdnRjMFlUeFRzczBRNlFhUjRXQ001WVFKUEtnTGt3R0p4ejJCT2VJMkF5N01EYVJ3TjRMYmwwZUNCdm9jazZGWkczcW42TTNKR0FQcm0wN1NJeDByNGRNQnBIeGZaY1NSOGh5a3NsQUU1MVg?oc=5",
+   "ts": "2026-12-18T15:02:49Z",
+   "tags": [
+    "MACRO"
+   ],
+   "srcs": [
+    "Morningstar",
+    "24/7 Wall St.",
+    "CNBC"
+   ],
+   "alt": [
+    [
+     "Morningstar",
+     "Interest Rate Hikes, Cuts, or a Pause? What to Expect from the Fed in 2027",
+     "https://news.google.com/rss/articles/CBMilAFBVV95cUxORFlMUGR2OVk2MlFvOFI1SGxzTTRELWJ6UlZNSnlnOWl3VFVwZ0VuZVp6cmlnNWUteVJhX2YxaHJVNGdFeXRsYURGdF9vUjNFemdONWRmSVFYa2xlUFk1RU5uUDlodEZlZDJBSmNpaHhmNElxNkl6cGVWSDd4dDdTZVM1eEFXbUxDb1dHa1F1bXJMQ05D?oc=5"
+    ],
+    [
+     "24/7 Wall St.",
+     "Trump Handpicked Kevin Warsh to Run the Fed. 2 Interest Rate Hikes Later, He’s Already Having Second Thoughts.",
+     "https://news.google.com/rss/articles/CBMi5AFBVV95cUxONXk1eXJPSFJpZHNkNkZpMk4xLWpHZkM1d2tfc3FvVEppWHlzR0Ewal9QWlFRMm5hSnNmMjFrazlSLTZscklFZWZJLXZ5c0pPOGtfdXByeTZLdEtCLXNiTzJBaHdjMndKcGx1WUthZHNLRENURTdpX0t2TG9ERDdSUTBIdzI0d0hhaWUzS0hERW5ZUjVmUXZsZnYwTnNZalo5SlpfQ0l0bmpSX01Ea2w0TEFYdWFUVkZjcEQ4Wl9SS0hVREZnWUZIMGV0Nm1ybXVlT1dQNkdOajdaNnBRWEJ5TUZxOE4?oc=5"
+    ]
+   ]
   },
   {
    "h": "VanEck Says Bitcoin Whale Buying Is Address Migration, Not Accumulation",
@@ -1329,13 +1368,12 @@
    "alt": []
   },
   {
-   "h": "How a Crypto Influencer Says He Lost 107 Bitcoin",
-   "s": "Crypto influencer Pushpendra Singh says a client once paid him about 107 Bitcoin for a software job. He never spent any of it, because he lost access to the wallet. At today’s prices, that stash would be worth roughly $4.7 million. Singh is a Hindi-language crypto educator and a Bitunix partner. He told the story",
-   "url": "https://beincrypto.com/how-crypto-influencer-lost-107-bitcoin/",
-   "ts": "2026-12-18T14:21:22Z",
+   "h": "Record $7.6 Trillion Options Expiry Hides a Big S&P 500 Test Right After Christmas",
+   "s": "A record $7.6 trillion options expiration settles Friday, but Morgan Stanley data puts the bigger stock risk on December 31.",
+   "url": "https://beincrypto.com/record-options-expiration-december-31-risk/",
+   "ts": "2026-12-18T14:28:59Z",
    "tags": [
-    "BTC",
-    "ONCHAIN"
+    "EQUITIES"
    ],
    "srcs": [
     "BeInCrypto"
@@ -1421,6 +1459,25 @@
      "Cointelegraph",
      "World Liberty Financial agrees to pay $36.5K in Justin Sun legal costs",
      "https://cointelegraph.com/news/world-liberty-pay-365k-justin-sun-legal-fees?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+    ]
+   ]
+  },
+  {
+   "h": "Fed holds interest rates steady as inflation hits 3-year high - ABC News",
+   "s": "",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxObE9meWdub2FOS2dVY0pKYUxReEZrZGJhMnIyNG9JTEJpZlhISXFXMlZGZk1kSjRPWlRPejV6aTdXSHZnWWFkeHBvZVEydk9Sa1dLallzVGtIenB2OV9yR2daTDNrb2psQW5uZ2JSYnlOMUxmYzExZ1NBT1V3OGVlaERaZ1pPaVYwTDUyNVJCR1lJUkpoRFhhMzJha09TOVXSAaQBQVVfeXFMUGc0WHV5TzVaUnlTZjZ2Y1h3RHdSSnc0LWZoTzF3Uzk4WFkyQVByY1kxNkNoeDREX3Z6TDRSOUsyMmFvbHBGUWNlWUlXZGxJZFN6RFB5NWREWWtlRXUyMXJyUUlMTXo0cmh4NlpfT1pMUklyOGJLb1F5SDdteTItMzl5NVQybXk5U2ZQWkRGYmhnU0dJZ2hoTEFjb3FLaktRcjZNbDc?oc=5",
+   "ts": "2026-12-18T13:51:46Z",
+   "tags": [
+    "MACRO"
+   ],
+   "srcs": [
+    "Breaking News, Latest News and Videos"
+   ],
+   "alt": [
+    [
+     "Breaking News, Latest News and Videos",
+     "Will the Fed raise interest rates this year? Divided economists weigh in - ABC News",
+     "https://news.google.com/rss/articles/CBMipAFBVV95cUxNX3NMLXhhYU1lOVVLWU9sY0k0SDUyQnEwMG9SZ1RzNHZobTIyYk9KWGJlOGhic3FKdlQ2NXlIVDF6SW1oRlNWZlY2NHlNLWlnNGoybzAwLWlkV3V1Q1ZtM21KS2FLTy02NEF6VjY4UmFNc2hYa21mRURlSkJYZWxtc1R3VmRYZFlKNUU3NzZiMkZGNGJZcG1xZUNCN0RQNkRndEVPb9IBqgFBVV95cUxOU1FSZ3pWOURaQUxBS296TzBtRFFGclJXTnpLYWwzZXU1Q01kcVZUczBxUDAwR3FaYmFZdzlXUWM2T0Q3TDVldm9nSVY4OERYRUtkdm5sdndPSU1ETU1yc3BuMEpXLTd2VFFZRTVQcWdMZFdEZ0EzYjhTS200RFBkZy1jbE01WVhVbEgyX1Z2dXc4MWxmbXd6cl9pSlp2TDRldkdkS2hwOVE0Zw?oc=5"
     ]
    ]
   },
@@ -1532,38 +1589,6 @@
    "alt": []
   },
   {
-   "h": "The Fed’s Dot Plot Muddles the Message on Inflation",
-   "s": "",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQN2hsYWVKSEdGOW9xMjg2Wm9jQWVncEw1X21pcUVkU0NmU3VtZGdPQkRoOHVsWUEwckhpMjFQcWFnbkFvT2dsdU41M2RRZjdjRzF3ZkNoeHpLOGgxWWxXcUNFb1BReS1DTzhTM3F6VHNXNTVRelRhRnJXSnZ1S2trbTQ0Ym5IN3hOUHZMRnBZbjAzR0p1b24wTW1CMFVXX1JyanRSTmJvYVFyNEtDV2ZGcTJSVQ?oc=5",
-   "ts": "2026-12-18T11:00:12Z",
-   "tags": [
-    "MACRO"
-   ],
-   "srcs": [
-    "Morningstar",
-    "24/7 Wall St.",
-    "CNBC",
-    "Bloomberg.com"
-   ],
-   "alt": [
-    [
-     "Morningstar",
-     "Interest Rate Hikes, Cuts, or a Pause? What to Expect from the Fed in 2027",
-     "https://news.google.com/rss/articles/CBMilAFBVV95cUxORFlMUGR2OVk2MlFvOFI1SGxzTTRELWJ6UlZNSnlnOWl3VFVwZ0VuZVp6cmlnNWUteVJhX2YxaHJVNGdFeXRsYURGdF9vUjNFemdONWRmSVFYa2xlUFk1RU5uUDlodEZlZDJBSmNpaHhmNElxNkl6cGVWSDd4dDdTZVM1eEFXbUxDb1dHa1F1bXJMQ05D?oc=5"
-    ],
-    [
-     "24/7 Wall St.",
-     "Trump Handpicked Kevin Warsh to Run the Fed. 2 Interest Rate Hikes Later, He’s Already Having Second Thoughts.",
-     "https://news.google.com/rss/articles/CBMi5AFBVV95cUxONXk1eXJPSFJpZHNkNkZpMk4xLWpHZkM1d2tfc3FvVEppWHlzR0Ewal9QWlFRMm5hSnNmMjFrazlSLTZscklFZWZJLXZ5c0pPOGtfdXByeTZLdEtCLXNiTzJBaHdjMndKcGx1WUthZHNLRENURTdpX0t2TG9ERDdSUTBIdzI0d0hhaWUzS0hERW5ZUjVmUXZsZnYwTnNZalo5SlpfQ0l0bmpSX01Ea2w0TEFYdWFUVkZjcEQ4Wl9SS0hVREZnWUZIMGV0Nm1ybXVlT1dQNkdOajdaNnBRWEJ5TUZxOE4?oc=5"
-    ],
-    [
-     "CNBC",
-     "The Fed is rethinking how it signals interest rates. What could replace the ‘dot plot’?",
-     "https://news.google.com/rss/articles/CBMihwFBVV95cUxQdmRJaW9UUG41RjV1eGVILVQ4UlU2Y1F4ZmNYQVNTbE94dzNsZnJsbGI1d2sxREt3QklGeGJzRDExZlhBOWdlUlhKZlY5eE9mc3ZMa3U2dm5RaWFnXzlZMGtpd0xYOHRFQXRBcXppUExSZWhzVDlCSzRQVWZ6SW1VaTVlek1kcmvSAYwBQVVfeXFMUDBpeFB3bExJMGk0bm1PNkpTZERzQ0lxRHJLdnRjMFlUeFRzczBRNlFhUjRXQ001WVFKUEtnTGt3R0p4ejJCT2VJMkF5N01EYVJ3TjRMYmwwZUNCdm9jazZGWkczcW42TTNKR0FQcm0wN1NJeDByNGRNQnBIeGZaY1NSOGh5a3NsQUU1MVg?oc=5"
-    ]
-   ]
-  },
-  {
    "h": "Four dormant Bitcoin addresses move nearly $92 million in BTC for the first time in over a decade",
    "s": "Four dormant Bitcoin addresses moved nearly $92 million worth of BTC originally received in 2011 and 2016.",
    "url": "https://www.theblock.co/news/markets/2026-12-18-four-dormant-bitcoin-addresses-move-nearly-92-million-in-btc-for-the-first-time-in-over-a-decade-456093",
@@ -1591,26 +1616,6 @@
    "alt": []
   },
   {
-   "h": "Record $7.6 Trillion Options Expiry: S&P 500 Breaches 7,300 as Bulls and Bears Square Off for Monday Showdown",
-   "s": "A record $7.6 trillion options expiration settles Friday, but Morgan Stanley data puts the bigger stock risk on December 31.",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1zOWNGanh3SGY5d1RqMUZqT01qdEd2RkFMYXJtczRGZERhUnY4R2lfb1VrTmpRQ1FNc2RtbXVQWDN3UjRHY2pkbFEwLW56dU5HZGJyRDdlR0o0NjcwTVlfdUVJRVVXTUJzZUkwZ2tubnBCS1NKNlE?oc=5",
-   "ts": "2026-12-18T10:25:00Z",
-   "tags": [
-    "EQUITIES"
-   ],
-   "srcs": [
-    "BigGo Finance",
-    "BeInCrypto"
-   ],
-   "alt": [
-    [
-     "BeInCrypto",
-     "Record $7.6 Trillion Options Expiry Hides a Big S&P 500 Test Right After Christmas",
-     "https://beincrypto.com/record-options-expiration-december-31-risk/"
-    ]
-   ]
-  },
-  {
    "h": "FBI says TraderTraitor used fake company to target crypto firms as North Korean thefts near $8 billion",
    "s": "North Korean hackers used fake recruitment drives and malicious coding tests to breach crypto firms amid record cryptocurrency thefts.",
    "url": "https://www.theblock.co/news/regulation/2026-12-18-fbi-tradertraitor-fake-company-north-korean-thefts-456080",
@@ -1620,19 +1625,6 @@
    ],
    "srcs": [
     "The Block"
-   ],
-   "alt": []
-  },
-  {
-   "h": "Japan lifts interest rate again, ending the year with most hikes since 1989",
-   "s": "",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBBTWlBLV93QjY4Yk9Na05Qb3o3elozQThwbGJqelFGcmR4NkNlZkVqVGVxNzFmZWVKRi1wc2I5YUk4WlBhYmlud1lxTDRnVl9BaHFXLTFET29MQWc?oc=5",
-   "ts": "2026-12-18T08:12:12Z",
-   "tags": [
-    "MACRO"
-   ],
-   "srcs": [
-    "BBC"
    ],
    "alt": []
   },
@@ -1666,25 +1658,6 @@
     "bloomingbit"
    ],
    "alt": []
-  },
-  {
-   "h": "Will the Fed raise interest rates this year? Divided economists weigh in - ABC News",
-   "s": "",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNX3NMLXhhYU1lOVVLWU9sY0k0SDUyQnEwMG9SZ1RzNHZobTIyYk9KWGJlOGhic3FKdlQ2NXlIVDF6SW1oRlNWZlY2NHlNLWlnNGoybzAwLWlkV3V1Q1ZtM21KS2FLTy02NEF6VjY4UmFNc2hYa21mRURlSkJYZWxtc1R3VmRYZFlKNUU3NzZiMkZGNGJZcG1xZUNCN0RQNkRndEVPb9IBqgFBVV95cUxOU1FSZ3pWOURaQUxBS296TzBtRFFGclJXTnpLYWwzZXU1Q01kcVZUczBxUDAwR3FaYmFZdzlXUWM2T0Q3TDVldm9nSVY4OERYRUtkdm5sdndPSU1ETU1yc3BuMEpXLTd2VFFZRTVQcWdMZFdEZ0EzYjhTS200RFBkZy1jbE01WVhVbEgyX1Z2dXc4MWxmbXd6cl9pSlp2TDRldkdkS2hwOVE0Zw?oc=5",
-   "ts": "2026-12-18T05:07:08Z",
-   "tags": [
-    "MACRO"
-   ],
-   "srcs": [
-    "Breaking News, Latest News and Videos"
-   ],
-   "alt": [
-    [
-     "Breaking News, Latest News and Videos",
-     "Fed holds interest rates steady as inflation hits 3-year high - ABC News",
-     "https://news.google.com/rss/articles/CBMinwFBVV95cUxObE9meWdub2FOS2dVY0pKYUxReEZrZGJhMnIyNG9JTEJpZlhISXFXMlZGZk1kSjRPWlRPejV6aTdXSHZnWWFkeHBvZVEydk9Sa1dLallzVGtIenB2OV9yR2daTDNrb2psQW5uZ2JSYnlOMUxmYzExZ1NBT1V3OGVlaERaZ1pPaVYwTDUyNVJCR1lJUkpoRFhhMzJha09TOVXSAaQBQVVfeXFMUGc0WHV5TzVaUnlTZjZ2Y1h3RHdSSnc0LWZoTzF3Uzk4WFkyQVByY1kxNkNoeDREX3Z6TDRSOUsyMmFvbHBGUWNlWUlXZGxJZFN6RFB5NWREWWtlRXUyMXJyUUlMTXo0cmh4NlpfT1pMUklyOGJLb1F5SDdteTItMzl5NVQybXk5U2ZQWkRGYmhnU0dJZ2hoTEFjb3FLaktRcjZNbDc?oc=5"
-    ]
-   ]
   },
   {
    "h": "Bitcoin developers publish revised ‘Waystone’ quantum upgrade proposal following community pushback",
@@ -2058,20 +2031,6 @@
    "alt": []
   },
   {
-   "h": "Ondo Perps adopts Chainlink Data Streams for 16 US stock perps, including Apple, Coinbase and Tesla",
-   "s": "Ondo Perps is using Chainlink Data Streams to price 16 perpetual markets on U.S. stocks and ETFs with 24/5 coverage.",
-   "url": "https://www.theblock.co/news/business/2026-12-17-ondo-perps-chainlink-data-streams-us-stock-perpetuals-455969",
-   "ts": "2026-12-17T18:05:02Z",
-   "tags": [
-    "ETF",
-    "PERPS"
-   ],
-   "srcs": [
-    "The Block"
-   ],
-   "alt": []
-  },
-  {
    "h": "Bitcoin Bounces But Fear Index Stays Low: Is a Double Bottom Forming?",
    "s": "Bitcoin just posted its best day in weeks. Crypto traders are still too scared to notice, and the trend indicators say they might have a point.",
    "url": "https://decrypt.co/385303/bitcoin-bounces-fear-index-double-bottom-forming",
@@ -2133,20 +2092,6 @@
    "tags": [],
    "srcs": [
     "Decrypt"
-   ],
-   "alt": []
-  },
-  {
-   "h": "Bitcoin Fell 32%. Tokenized Assets Grew 65%",
-   "s": "The SEC Sets a Two-Year Course for Tokenized Markets The SEC’s top markets official laid out a two-year plan for tokenized securities last week. Jamie Selway, director of the Division of Trading and Markets, told a Dec 9 policy summit that his agenda centers on two parts of the market. He advocated for a framework",
-   "url": "https://www.theblock.co/newsletters/tokenization-briefing/2026-12-17-bitcoin-fell-32-tokenized-assets-grew-65-455688",
-   "ts": "2026-12-17T17:00:00Z",
-   "tags": [
-    "BTC",
-    "REGULATION"
-   ],
-   "srcs": [
-    "The Block"
    ],
    "alt": []
   },
@@ -2345,17 +2290,6 @@
      "https://news.google.com/rss/articles/CBMipwFBVV95cUxOVm41SGN6Tm1KNlA0cjF1el9tVTV5Unhua1h5c1BiTTg0WENtN01vY0hIQUFGdU0xXy1RU0VPZ2Rfb2ppTXk1bVlmcmgybHl0YUo4Yk40UFkxVkN5bDh0OS16dGc1MW9hYUhlcWYwMzVETy1VZnpUWGtRcDRuSEhvdnRkOXZtMjhNX3ZzT2ktRkNaSW5vdG9WdHlmS0t6ZFY3XzZGbjI2WdIBrAFBVV95cUxNSHRXa243a09hRGtJYmF0eUVOLUprSnc0S1VMbDFveHZpSGZhaktHMkNWRW5UYTdBY1JDdGJ2dHg2UVRSVUM3MW1HUFVzakpRU2phb2dLOExOU3lycHZXMl81WGxULXFNWWMzdmRzd0NSU201QU1Wc1JlOXdzWk1SX1g5bGJuRldqV1lPNGlSbXBtSHpIZzNHdVVxNmU1SVpxYUk4R1FxeGlXb2k1?oc=5"
     ]
    ]
-  },
-  {
-   "h": "From Reading Lips to Guessing PINs: GPT-6.3 Astra Is Getting Creepy",
-   "s": "Early experiments suggest OpenAI's newest model can infer information hidden from cameras, raising privacy concerns even as blind tests expose the limitations of its much hyped ability to read lips.",
-   "url": "https://decrypt.co/385260/reading-lips-guessing-pins-gpt-6-3-astra-getting-creepy",
-   "ts": "2026-12-16T22:15:02Z",
-   "tags": [],
-   "srcs": [
-    "Decrypt"
-   ],
-   "alt": []
   }
  ]
 }
