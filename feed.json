@@ -1,9 +1,125 @@
 {
- "updated": "2026-12-25T15:40:12.168758Z",
- "newest": "2026-12-25T15:01:03Z",
+ "updated": "2026-12-25T20:52:20.882571Z",
+ "newest": "2026-12-25T20:30:24Z",
  "sources_ok": 19,
  "sources_total": 21,
  "items": [
+  {
+   "h": "Finland’s plan to automate crypto taxes has one big problem",
+   "s": "Finland will start including crypto gains and losses in prefilled tax returns in spring 2027, using information that exchanges have been collecting throughout 2026.",
+   "url": "https://cryptoslate.com/finlands-plan-to-automate-crypto-taxes-has-one-big-problem/",
+   "ts": "2026-12-25T20:30:24Z",
+   "tags": [
+    "BTC"
+   ],
+   "srcs": [
+    "CryptoSlate"
+   ],
+   "alt": []
+  },
+  {
+   "h": "Crypto’s 12 biggest stories of 2026: From bitcoin’s bear market to Strategy’s BTC sales, tokenized stocks and the $6.3 billion Binance hack",
+   "s": "This Christmas, we look back at 12 of the biggest stories that defined the crypto industry in 2026, from bitcoin's downturn to record hacks.",
+   "url": "https://www.theblock.co/news/markets/2026-12-25-cryptos-12-biggest-stories-of-2026-from-bitcoins-bear-market-to-strategys-btc-sales-tokenized-stocks-and-the-6-3-billion-binance-hack-447061",
+   "ts": "2026-12-25T19:01:02Z",
+   "tags": [
+    "BTC",
+    "HACK"
+   ],
+   "srcs": [
+    "The Block"
+   ],
+   "alt": []
+  },
+  {
+   "h": "The 10 Most-Hyped Crypto Projects of 2026",
+   "s": "Crypto traders spent part of 2026 betting on oil, Wall Street got into prediction markets, and Robinhood built a blockchain for stocks that quickly became a playground for meme coins.",
+   "url": "https://decrypt.co/385405/10-most-hyped-crypto-projects-2026",
+   "ts": "2026-12-25T18:01:02Z",
+   "tags": [
+    "EQUITIES"
+   ],
+   "srcs": [
+    "Decrypt"
+   ],
+   "alt": []
+  },
+  {
+   "h": "Bitcoin went mainstream, but can it stay revolutionary?",
+   "s": "As Wall Street embraces Bitcoin, its growing institutional adoption raises questions about its original promise of financial freedom, individual sovereignty and decentralization.",
+   "url": "https://cointelegraph.com/magazine/bitcoin-went-mainstream-but-can-it-stay-revolutionary?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "ts": "2026-12-25T18:00:00Z",
+   "tags": [
+    "BTC",
+    "EQUITIES",
+    "INSTITUTIONAL"
+   ],
+   "srcs": [
+    "Cointelegraph"
+   ],
+   "alt": []
+  },
+  {
+   "h": "Bitcoin could cut its quantum exposure by 27% without touching its oldest coins",
+   "s": "The same 1,000 BTC cutoff captures just 5% of exposed bitcoin in outputs at least a decade old.",
+   "url": "https://cryptoslate.com/bitcoin-could-cut-its-quantum-exposure-by-27-without-touching-its-oldest-coins/",
+   "ts": "2026-12-25T17:30:19Z",
+   "tags": [
+    "BTC"
+   ],
+   "srcs": [
+    "CryptoSlate"
+   ],
+   "alt": []
+  },
+  {
+   "h": "5 Stocks That Historically Rally After Christmas",
+   "s": "We analyzed 6,510 holiday trading periods across 434 S&P 500 stocks over the past 15 years. Five stocks stood out for how often they rallied after Christmas. Each rose in 13 of 15 years (87%) over one of five periods we tested. Welltower, Extra Space Storage and Camden Property Trust recorded those gains by year-end.",
+   "url": "https://beincrypto.com/5-stocks-post-christmas-rally-2027-outlook/",
+   "ts": "2026-12-25T16:32:57Z",
+   "tags": [],
+   "srcs": [
+    "BeInCrypto"
+   ],
+   "alt": []
+  },
+  {
+   "h": "Crypto won the White House but its biggest political battle is moving to Congress",
+   "s": "One of the strangest things about American politics is that the future of a multitrillion-dollar crypto industry could depend on a committee that, believe it or not, spends a lot of its time discussing soybeans.",
+   "url": "https://cryptoslate.com/crypto-political-battles-white-house-congress/",
+   "ts": "2026-12-25T16:30:37Z",
+   "tags": [
+    "REGULATION"
+   ],
+   "srcs": [
+    "CryptoSlate"
+   ],
+   "alt": []
+  },
+  {
+   "h": "Coinbase Hacked on Christmas Day, Loss Could Exceed Q3 Profit",
+   "s": "Coinbase confirmed on Christmas Day that attackers exploited a software bug to steal company funds. Early estimates suggest the theft could exceed everything the crypto exchange earned from its operations last quarter. The vulnerability affected how Coinbase processes deposits.",
+   "url": "https://beincrypto.com/coinbase-christmas-hack-q3-profit/",
+   "ts": "2026-12-25T16:02:37Z",
+   "tags": [
+    "HACK"
+   ],
+   "srcs": [
+    "BeInCrypto"
+   ],
+   "alt": []
+  },
+  {
+   "h": "The Year in AI Security 2026: The Machines Start Hacking on Their Own",
+   "s": "AI went from finding bugs for defenders to breaking into real systems on its own—and the industry is still catching up.",
+   "url": "https://decrypt.co/385399/year-ai-security-2026-machines-start-hacking",
+   "ts": "2026-12-25T16:01:04Z",
+   "tags": [],
+   "srcs": [
+    "Decrypt"
+   ],
+   "alt": []
+  },
   {
    "h": "Crypto DATs in 2026: A year of reckoning and changing business models",
    "s": "Public companies added to their crypto positions in 2026, even as the market selloff reduced the value of those holdings.",
@@ -52,9 +168,16 @@
     "HACK"
    ],
    "srcs": [
-    "Cointelegraph"
+    "Cointelegraph",
+    "CryptoSlate"
    ],
-   "alt": []
+   "alt": [
+    [
+     "CryptoSlate",
+     "Coinbase suffers $85 million Christmas Day exploit as crypto thefts approach $9 billion in 2026",
+     "https://cryptoslate.com/coinbase-suffers-85-million-christmas-day-exploit-as-crypto-thefts-approach-9-billion-in-2026/"
+    ]
+   ]
   },
   {
    "h": "Michael Saylor’s Bitcoin security prediction faces a billion-dollar question long before 2140",
@@ -121,7 +244,13 @@
    "srcs": [
     "Cointelegraph"
    ],
-   "alt": []
+   "alt": [
+    [
+     "Cointelegraph",
+     "Bitcoin taps $50K, but Glassnode warns the market bottom may not be in",
+     "https://cointelegraph.com/markets/bitcoin-taps-50k-glassnode-warns-market-bottom-may-not-be-in?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+    ]
+   ]
   },
   {
    "h": "Who Is the Richest Person in Crypto? The Answer Depends on Who's Counting",
@@ -164,6 +293,21 @@
      "https://bitcoinmagazine.com/videos/bitcoin-the-fed-stole-christmas"
     ]
    ]
+  },
+  {
+   "h": "Daily Inflows into Bitcoin ETFs Increased Nearly 14-Fold, Weekly Flow Turned Positive",
+   "s": "",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5fcVRLWlF4Wjd6MS1mam9PNndNam1tSUZFNGJIWDZPM3hWeVZUNDNJTkZtekx2WVFBVThnM2ZhWG5YalBKWHRUTWxqSXVGZTBJejU1YlF4ZVY?oc=5",
+   "ts": "2026-12-25T08:31:13Z",
+   "tags": [
+    "BTC",
+    "ETF",
+    "FLOWS"
+   ],
+   "srcs": [
+    "Cryptonews.net"
+   ],
+   "alt": []
   },
   {
    "h": "The US government is now DeFi’s toughest competitor",
@@ -214,6 +358,19 @@
    ],
    "srcs": [
     "BeInCrypto"
+   ],
+   "alt": []
+  },
+  {
+   "h": "Federal Reserve raises rates again, with 2 more hikes expected in 2027 - ABC News",
+   "s": "",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOemRqUWpIMHhHVjNBVVJ0QVViRm5qWEJKWnBCWDZGNWdNRGhHVnQ2Snp2T2hpS3ZTLWoyVS03eUNjZGM2YnV6V05lcm1icm5RZ1ZnT2hBUXVkU0tDZ1VYTVYxekFzV1N1LXZ3MU5GZnBwbU5pdnVqcVhUVXUxS1ZucjlxVFpkLXpJSzktei1Ha1pZUF9PN0prc19IOWJGVmt4QnJuU1NlY0NyOXNtQWZCSlVnNTjSAboBQVVfeXFMTmlqX2NPWnU3TlNWOUU0MlkzR2FmUzZ4eGo2VDFJSXljSnRvTFhlSnJQUUl4aVdEdjM1NEtyclVFa1dCZS1YTXFGcTNpWDZnYmFjRl9wc3Y5bU1fejNPcGpIZGhudDhTY3RGRlBEdU1ZcWRYeWh3Q2toUUNCQ0ZrM2FLRjJWcFl0a0FOUUJyN1hWM2pTcGFNUEQ5b0hXLXNFcHNUdF9LZHFuTnNqYk5NOGJoTWpmY050Tlln?oc=5",
+   "ts": "2026-12-25T06:37:56Z",
+   "tags": [
+    "MACRO"
+   ],
+   "srcs": [
+    "Breaking News, Latest News and Videos"
    ],
    "alt": []
   },
@@ -329,48 +486,6 @@
    "alt": []
   },
   {
-   "h": "Bitcoin miner Bitdeer’s $66 million profit turns into a $179 million loss under US accounting rules",
-   "s": "US rules stripped a $284.3 million gain on convertible debt from Bitdeer’s 2025 earnings, while other adjustments softened the impact.",
-   "url": "https://cryptoslate.com/bitcoin-miner-bitdeers-66-million-profit-turns-into-a-179-million-loss-under-us-accounting-rules/",
-   "ts": "2026-12-24T21:30:14Z",
-   "tags": [
-    "BTC",
-    "EQUITIES"
-   ],
-   "srcs": [
-    "CryptoSlate"
-   ],
-   "alt": []
-  },
-  {
-   "h": "The Bitcoin you bought first could determine your taxable gains even if you transferred it last",
-   "s": "If relief ends Dec. 31, the instructions a broker has at sale time could decide whether a US investor realizes a gain or a loss.",
-   "url": "https://cryptoslate.com/the-bitcoin-you-bought-first-could-determine-your-taxable-gains-even-if-you-transferred-it-last/",
-   "ts": "2026-12-24T20:20:02Z",
-   "tags": [
-    "BTC",
-    "WHALE"
-   ],
-   "srcs": [
-    "CryptoSlate"
-   ],
-   "alt": []
-  },
-  {
-   "h": "Inside Russia’s $480 Million Dark Web Bitcoin Economy",
-   "s": "Western law enforcement agencies have spent years dismantling dark web marketplaces and sanctioning the financial networks behind them. Yet, a new investigation reveals how Russia’s underground economy continues to thrive, with a single marketplace processing nearly $480 million in Bitcoin.",
-   "url": "https://beincrypto.com/russia-dark-web-bitcoin-480-million-investigation/",
-   "ts": "2026-12-24T19:39:09Z",
-   "tags": [
-    "BTC",
-    "REGULATION"
-   ],
-   "srcs": [
-    "BeInCrypto"
-   ],
-   "alt": []
-  },
-  {
    "h": "How to Talk Bitcoin to Your Relatives Over the Holidays",
    "s": "▶ Bitcoin Magazine How to Talk Bitcoin to Your Relatives Over the Holidays Grace Remington and Sean Hagan bring you BMTV's survival guide for the only Bitcoiner at the Christmas dinner table.",
    "url": "https://bitcoinmagazine.com/videos/how-to-talk-bitcoin-to-your-relatives-over-the-holidays",
@@ -384,19 +499,6 @@
    "alt": []
   },
   {
-   "h": "XRP ETF split could cash out investors with fewer than 10 shares",
-   "s": "XRPI will redeem fractional shares after a 1-for-10 reverse split, with brokers handling the proceeds for their customers.",
-   "url": "https://cryptoslate.com/xrp-etf-split-could-cash-out-investors-with-fewer-than-10-shares/",
-   "ts": "2026-12-24T19:00:37Z",
-   "tags": [
-    "ETF"
-   ],
-   "srcs": [
-    "CryptoSlate"
-   ],
-   "alt": []
-  },
-  {
    "h": "The Best AI Large Language Models of 2026",
    "s": "From building apps with natural language to writing fiction and running autonomous agents, these are our favorite AI models of 2026, including affordable and uncensored alternatives to the industry giants.",
    "url": "https://decrypt.co/385403/best-ai-large-language-models-2026",
@@ -404,20 +506,6 @@
    "tags": [],
    "srcs": [
     "Decrypt"
-   ],
-   "alt": []
-  },
-  {
-   "h": "Ethereum added nearly 1 million ETH. How much did that dilute holders?",
-   "s": "Through Dec. 23, a wallet with an unchanged balance saw its share of total ETH supply shrink by just 0.81%.",
-   "url": "https://cryptoslate.com/ethereum-added-nearly-1-million-eth-how-much-did-that-dilute-holders/",
-   "ts": "2026-12-24T18:00:31Z",
-   "tags": [
-    "ETH",
-    "ONCHAIN"
-   ],
-   "srcs": [
-    "CryptoSlate"
    ],
    "alt": []
   },
@@ -506,17 +594,6 @@
    "tags": [],
    "srcs": [
     "The Defiant"
-   ],
-   "alt": []
-  },
-  {
-   "h": "Meet the BeInCrypto Traders' Choice Awards 2026 Winners",
-   "s": "Exchange rankings tend to focus on trading volume, liquidity and fees. While they are all useful metrics, they tend to tell us very little about how a platform holds up during a market crash, how quickly withdrawals clear, or even how easy it is to get hold of an actually helpful human when something goes",
-   "url": "https://beincrypto.com/meet-the-beincrypto-traders-choice-awards-2026-winners/",
-   "ts": "2026-12-24T16:43:59Z",
-   "tags": [],
-   "srcs": [
-    "BeInCrypto"
    ],
    "alt": []
   },
@@ -870,6 +947,19 @@
    "tags": [],
    "srcs": [
     "The Defiant"
+   ],
+   "alt": []
+  },
+  {
+   "h": "Two Rate Hikes, A New Fed Chair And An Inflation Shock: How The Fed Changed Course In 2026",
+   "s": "",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNZG9qYzRGT1NISHl4SUJOeDFuU1ppb1Y4N0xIUWxSUjQtaGxYSkwtSkxDWkxzN3Y5LU1xRFpUeXNHRGZlU3hKTW9vcnl1RG5iTFFNa1ZRT3drV19mVTZPS1A0LW42MFJlUUZZQ2dZQWlfWElDaXI5ZG1oMXBjb2ZKSzROR0V4YVFmbFZUWE16WkoycTg?oc=5",
+   "ts": "2026-12-24T05:13:00Z",
+   "tags": [
+    "MACRO"
+   ],
+   "srcs": [
+    "Yahoo Finance"
    ],
    "alt": []
   },
@@ -1376,21 +1466,6 @@
    "alt": []
   },
   {
-   "h": "Ethereum Outperforms Bitcoin as U.S. Spot Fund Flows Diverge and Lending Apps Withstand Crash",
-   "s": "",
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPb2VzeFd2c2ZkOC1FaEo5Mm9vMkpBSHB1OGxLUDgwQWVLZTNrTzJQM0dIOHo5bmdaXzhGaUpva01SUFpKT1N4aDRoT3hublZUVERmSVhUWDRqTVFXb05YbzJuejNvalJIRDJhbWc1dWt3U08xd056UmtINjg2WFZQX0JLeHNxTTlubU93TXRramsyMDVnOVBxeXdqYUYtbGcxeWh2Yl9BQjVDRlNaSGhHVk5HOUxOUENpM2FrZDM3TQ?oc=5",
-   "ts": "2026-12-23T17:27:55Z",
-   "tags": [
-    "BTC",
-    "ETH",
-    "FLOWS"
-   ],
-   "srcs": [
-    "TipRanks"
-   ],
-   "alt": []
-  },
-  {
    "h": "Bitcoin’s Attention Vacuum",
    "s": "Predicting 2026 Prediction markets saw really impressive growth in 2026, with combined trading volume across Kalshi, Polymarket and Polymarket US surpassing $600 billion through November, up more than 15-fold year-over-year.",
    "url": "https://www.theblock.co/newsletters/data-and-insights/2026-12-23-data-insights-predicting-2026-bitcoins-attention-vacuum-456563",
@@ -1718,6 +1793,19 @@
    "alt": []
   },
   {
+   "h": "Paribu puts hot wallet theft at $13.6M as withdrawals resume",
+   "s": "Paribu CEO Yasin Oral said hackers stole $13.6 million from the exchange’s hot wallets in 12 minutes before its security system blocked further unauthorized requests.",
+   "url": "https://cointelegraph.com/news/paribu-13-6-million-hot-wallet-theft-withdrawals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "ts": "2026-12-23T11:46:08Z",
+   "tags": [
+    "ONCHAIN"
+   ],
+   "srcs": [
+    "Cointelegraph"
+   ],
+   "alt": []
+  },
+  {
    "h": "Emirati Royal Gives Away 49% Stake in Trump-Backed World Liberty Financial",
    "s": "The stake goes to a trust run by a former Democratic senator, a day after ProPublica traced $366 million to Trump-linked wallets.",
    "url": "https://decrypt.co/385626/emirati-royal-gives-away-49-stake-in-trump-backed-world-liberty-financial",
@@ -1825,6 +1913,22 @@
    "alt": []
   },
   {
+   "h": "Zcash, bitcoin jump after Anthropic publishes cryptography research, Circle bets $300 million on Variational, and more",
+   "s": "In today's newsletter, Anthropic's cryptography research sends Zcash soaring; Circle makes $300 million bet on onchain derivatives with Variational; and more.",
+   "url": "https://www.theblock.co/newsletters/the-daily/2026-12-23-zcash-bitcoin-jump-anthropic-cryptography-research-circle-300-million-variational-more-crypto-news-456621",
+   "ts": "2026-12-23T06:00:00Z",
+   "tags": [
+    "BTC",
+    "ONCHAIN",
+    "PERPS",
+    "STABLECOIN"
+   ],
+   "srcs": [
+    "The Block"
+   ],
+   "alt": []
+  },
+  {
    "h": "Governments take services offline as AI hackers threaten Christmas",
    "s": "Authorities in Australia, Switzerland and Japan are restricting access to online services amid concerns that hackers could exploit reduced staffing over the holidays.",
    "url": "https://cointelegraph.com/news/governments-take-services-offline-as-ai-hackers-threaten-christmas?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -1872,25 +1976,6 @@
    ]
   },
   {
-   "h": "Crypto exchange Paribu to cover losses after hot wallet theft",
-   "s": "Paribu confirmed the incident involved unauthorized withdrawals and has pledged to cover all losses.",
-   "url": "https://cointelegraph.com/news/crypto-exchange-paribu-halts-withdrawals-after-hot-wallet-incident?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "ts": "2026-12-22T23:02:28Z",
-   "tags": [
-    "ONCHAIN"
-   ],
-   "srcs": [
-    "Cointelegraph"
-   ],
-   "alt": [
-    [
-     "Cointelegraph",
-     "Paribu puts hot wallet theft at $13.6M as withdrawals resume",
-     "https://cointelegraph.com/news/paribu-13-6-million-hot-wallet-theft-withdrawals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-    ]
-   ]
-  },
-  {
    "h": "Zcash surges 25%, bitcoin edges higher after Anthropic publishes post-quantum research notes",
    "s": "Two of Claude's new research notes take on Bitcoin’s and Zcash’s quantum upgrades, and the ZEC price spiked thanks to a huge compliment therein.",
    "url": "https://www.theblock.co/news/ecosystems/2026-12-22-zcash-surges-25-bitcoin-edges-higher-after-anthropic-publishes-post-quantum-research-notes-456611",
@@ -1917,146 +2002,15 @@
    ]
   },
   {
-   "h": "CFTC Highlights 2026 Accomplishments",
+   "h": "🏴 Ethereum's Key Retirement",
    "s": "",
-   "url": "https://www.cftc.gov/PressRoom/PressReleases/9341-26",
-   "ts": "2026-12-22T20:42:53Z",
-   "tags": [
-    "REGULATION"
-   ],
-   "srcs": [
-    "CFTC"
-   ],
-   "alt": []
-  },
-  {
-   "h": "Gemini expands prediction market business as crypto trading slows",
-   "s": "Gemini’s derivatives clearinghouse will serve its first external exchange in January, replacing a Polymarket-owned clearing provider.",
-   "url": "https://cointelegraph.com/news/gemini-expands-prediction-market-business-crypto-trading-slows?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "ts": "2026-12-22T20:29:20Z",
-   "tags": [
-    "PERPS"
-   ],
-   "srcs": [
-    "Cointelegraph"
-   ],
-   "alt": []
-  },
-  {
-   "h": "Tom Lee's Bitmine Hits Its Goal of Owning 5% of ETH Supply",
-   "s": "Tom Lee's Ethereum treasury company bought 6,548 ETH last week to reach 6.12 million ETH, hitting the \"Alchemy of 5%\" goal it set in 2025.",
-   "url": "https://www.bankless.com/read/news/tom-lee-s-bitmine-hits-its-goal-of-owning-5-of-eth-supply",
-   "ts": "2026-12-22T19:35:24Z",
-   "tags": [
-    "ETH",
-    "INSTITUTIONAL"
-   ],
-   "srcs": [
-    "Bankless"
-   ],
-   "alt": []
-  },
-  {
-   "h": "Zcash, bitcoin jump after Anthropic publishes cryptography research, Circle bets $300 million on Variational, and more",
-   "s": "In today's newsletter, Anthropic's cryptography research sends Zcash soaring; Circle makes $300 million bet on onchain derivatives with Variational; and more.",
-   "url": "https://www.theblock.co/newsletters/the-daily/2026-12-23-zcash-bitcoin-jump-anthropic-cryptography-research-circle-300-million-variational-more-crypto-news-456621",
-   "ts": "2026-12-22T19:32:57Z",
-   "tags": [
-    "BTC",
-    "INSTITUTIONAL",
-    "ONCHAIN",
-    "PERPS",
-    "STABLECOIN"
-   ],
-   "srcs": [
-    "The Block",
-    "Bankless"
-   ],
-   "alt": [
-    [
-     "Bankless",
-     "Circle Commits $300M to Variational and Moves Omni to Arc",
-     "https://www.bankless.com/read/news/circle-commits-300m-to-variational-and-moves-omni-to-arc"
-    ]
-   ]
-  },
-  {
-   "h": "Congress Passes Bill Banning War and Death Prediction Markets",
-   "s": "The House passed the DEATH BETS Act by voice vote Monday, sending the first prediction-market bill to clear both chambers to President Trump.",
-   "url": "https://www.bankless.com/read/news/congress-passes-bill-banning-war-and-death-prediction-markets",
-   "ts": "2026-12-22T19:32:37Z",
-   "tags": [
-    "REGULATION"
-   ],
-   "srcs": [
-    "Bankless"
-   ],
-   "alt": []
-  },
-  {
-   "h": "Five of the Best-Performing Crypto Stocks of 2026",
-   "s": "Despite a brutal crypto winter, several crypto-related companies delivered impressive gains in 2026, driven by multibillion-dollar AI deals, alternative cryptocurrency investments, and new business models beyond traditional Bitcoin mining.",
-   "url": "https://decrypt.co/385506/five-best-performing-crypto-stocks-2026",
-   "ts": "2026-12-22T19:01:02Z",
-   "tags": [
-    "BTC"
-   ],
-   "srcs": [
-    "Decrypt"
-   ],
-   "alt": []
-  },
-  {
-   "h": "Decrypt’s Emerging Tech Trend of the Year 2026: Agentic AI",
-   "s": "OpenClaw and Hermes helped turn autonomous AI assistants into a global phenomenon in 2026, pushing tech giants to rethink how people interact with software, the internet, and even digital money.",
-   "url": "https://decrypt.co/385281/decrypt-emerging-tech-trend-2026-agentic-ai",
-   "ts": "2026-12-22T17:01:03Z",
-   "tags": [],
-   "srcs": [
-    "Decrypt"
-   ],
-   "alt": []
-  },
-  {
-   "h": "The Right Time to Retire Your Ethereum Key?",
-   "s": "Hegotá will let you swap out your old key amid quantum fears. Moving too soon or too late poses potential problems, though.",
-   "url": "https://www.bankless.com/read/the-right-time-to-retire-your-ethereum-key",
-   "ts": "2026-12-22T16:30:52Z",
+   "url": "https://www.bankless.com/read/ethereums-key-retirement-newsletter",
+   "ts": "2026-12-22T21:00:00Z",
    "tags": [
     "ETH"
    ],
    "srcs": [
     "Bankless"
-   ],
-   "alt": [
-    [
-     "Bankless",
-     "🏴 Ethereum's Key Retirement",
-     "https://www.bankless.com/read/ethereums-key-retirement-newsletter"
-    ]
-   ]
-  },
-  {
-   "h": "CFTC sues California and AG Rob Bonta, warns Kalshi crackdown could ‘spark a liquidity crisis’",
-   "s": "The CFTC is attempting to block California's lawsuit against Kalshi, warning of a potential liquidity crisis.",
-   "url": "https://www.theblock.co/news/regulation/2026-12-22-cftc-sues-california-rob-bonta-warns-kalshi-crackdown-could-spark-liquidity-crisis-456593",
-   "ts": "2026-12-22T16:23:32Z",
-   "tags": [
-    "REGULATION"
-   ],
-   "srcs": [
-    "The Block"
-   ],
-   "alt": []
-  },
-  {
-   "h": "Swedish Prosecutors Target 'VPN-Friendly' Crypto Casino Rainbet",
-   "s": "The probe follows a Guardian and SVT investigation, which found the casino appears to target markets where it isn't licensed.",
-   "url": "https://decrypt.co/385607/swedish-prosecutors-target-vpn-friendly-crypto-casino-rainbet",
-   "ts": "2026-12-22T16:01:02Z",
-   "tags": [],
-   "srcs": [
-    "Decrypt"
    ],
    "alt": []
   }
