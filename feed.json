@@ -1,9 +1,113 @@
 {
- "updated": "2026-12-27T22:57:52.619228Z",
- "newest": "2026-12-27T22:00:34Z",
+ "updated": "2026-12-28T02:42:50.729484Z",
+ "newest": "2026-12-28T02:09:09Z",
  "sources_ok": 19,
  "sources_total": 21,
  "items": [
+  {
+   "h": "Israeli officer indicted for Iran strike Polymarket bets also wagered on Yemen strike 23 minutes before public warning",
+   "s": "The Yemen bets have gone apparently unreported by Israeli media covering the soldier's indictment by Israeli prosecutors.",
+   "url": "https://www.theblock.co/news/regulation/2026-12-27-israeli-officer-polymarket-bets-457888",
+   "ts": "2026-12-28T02:09:09Z",
+   "tags": [
+    "REGULATION"
+   ],
+   "srcs": [
+    "The Block"
+   ],
+   "alt": []
+  },
+  {
+   "h": "US Bitcoin ETFs Draw ¥45.6 Billion Inflow, but Head for First Annual Net Outflow",
+   "s": "",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBXSm9lNGVtRGRBRjVsblczbDJwX05CRmFxR1k3UXUxZkxkdW9HcmtYeWVBU0JoZ3Zjd2ZyXzhIVHZ0bVE2Zk9HckMwTUx0NE9INExaZlpDM2x0bDdjZEMteUg0V1I3MEFYLXJGV1BPckRrN3NsZHc?oc=5",
+   "ts": "2026-12-28T01:55:00Z",
+   "tags": [
+    "BTC",
+    "ETF",
+    "FLOWS"
+   ],
+   "srcs": [
+    "BigGo Finance"
+   ],
+   "alt": []
+  },
+  {
+   "h": "Coinbase’s Christmas exploit, Bitcoin’s Santa rally: Hodler’s Digest",
+   "s": "Crypto hackers didn’t take Christmas off, with Coinbase among the firms hit over the holiday. Meanwhile, Bitcoin briefly reclaimed $50,000 and Ethereum developers advanced plans to tackle quantum threats.",
+   "url": "https://cointelegraph.com/magazine/coinbases-christmas-exploit-bitcoins-santa-rally-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "ts": "2026-12-28T01:41:23Z",
+   "tags": [
+    "BTC",
+    "ETH",
+    "HACK"
+   ],
+   "srcs": [
+    "Cointelegraph"
+   ],
+   "alt": []
+  },
+  {
+   "h": "US Stock Futures Hold Steady as Investors Await Fed Minutes",
+   "s": "",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFByT2NrUjRYWmF1QjdoeExPdmo4ZEg2bi10R0YyZVNfYUFxckZHanpHV21MMzdZcEUwWXlMcmlQZXRmTUhDTEs4ODlkdE1UM2UyOE5Rd1ZWUFVNcG9RcVVDdg?oc=5",
+   "ts": "2026-12-27T23:44:00Z",
+   "tags": [
+    "PERPS"
+   ],
+   "srcs": [
+    "cwibc.co.id"
+   ],
+   "alt": []
+  },
+  {
+   "h": "One Nvidia Supplier Just Made a Move That Could Boost NVDA Stock in 2027",
+   "s": "Nvidia stock could gain if smaller SK hynix memory stacks help it ship more AI chips. Here is the catch.",
+   "url": "https://beincrypto.com/nvidia-stock-2027-sk-hynix-memory/",
+   "ts": "2026-12-27T23:30:00Z",
+   "tags": [],
+   "srcs": [
+    "BeInCrypto"
+   ],
+   "alt": []
+  },
+  {
+   "h": "Curve DAO Opens Six Votes to ‘Soft-Pause’ 100 Pools",
+   "s": "The proposals would stop older pools from automatically shifting where they concentrate liquidity, while leaving swaps, deposits and withdrawals open.",
+   "url": "https://thedefiant.io/news/defi/curve-dao-opens-six-votes-to-soft-pause-100-pools",
+   "ts": "2026-12-27T23:25:07Z",
+   "tags": [],
+   "srcs": [
+    "The Defiant"
+   ],
+   "alt": []
+  },
+  {
+   "h": "How did stablecoin transfers hit $88.5 trillion in 11 months as supply shrank?",
+   "s": "Coinbase found that each dollar moved more often on average. A single swap shows why the increase is hard to translate into payments.",
+   "url": "https://cryptoslate.com/how-did-stablecoin-transfers-hit-88-5-trillion-in-11-months-as-supply-shrank/",
+   "ts": "2026-12-27T23:00:18Z",
+   "tags": [
+    "STABLECOIN"
+   ],
+   "srcs": [
+    "CryptoSlate"
+   ],
+   "alt": []
+  },
+  {
+   "h": "S&P 500's Christmas Rally Shares One Uncomfortable Trait With 2008",
+   "s": "The S&P 500 rally of 6.6% in four days is a move mostly seen in market crises since 1950. See what happened next.",
+   "url": "https://beincrypto.com/sp-500-rebound-history-2027-catch/",
+   "ts": "2026-12-27T23:00:00Z",
+   "tags": [
+    "EQUITIES"
+   ],
+   "srcs": [
+    "BeInCrypto"
+   ],
+   "alt": []
+  },
   {
    "h": "Disconnected your wallet from Pala? Your NFTs could still be at risk",
    "s": "Former users who disconnected their wallets from the defunct marketplace may still have active permissions on the blockchain.",
@@ -65,9 +169,16 @@
     "MACRO"
    ],
    "srcs": [
+    "Newsweek",
     "Crypto Briefing"
    ],
-   "alt": []
+   "alt": [
+    [
+     "Newsweek",
+     "Trump Calls Federal Reserve America’s ‘Most Dangerous Enemy’",
+     "https://news.google.com/rss/articles/CBMilwFBVV95cUxOTGlDQkFwZllQblVIMHJIUU80dllhSE9fTGxKVndYaG4tNDFvOTY2S2M0X3p0ZWxKRWFpSlFWUDBudnVNZmxvM3VJb3NrMkxOOHJhSTdzczNEcDItMGJxNVViaVVJbG1CbTR5cGVYRlA3ZllIdU01dFdIMWl3ZnRQOUFmNnVJcE1DUi0zZW56a1didDNWZElJ?oc=5"
+    ]
+   ]
   },
   {
    "h": "Bitcoin mining difficulty drops 5.9%, making 2026 its first down year ever",
@@ -345,20 +456,6 @@
    "alt": []
   },
   {
-   "h": "US Stock Market: Fed minutes in focus as Wall Street bets on another rate hike in January; what should investors expect?",
-   "s": "",
-   "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxQVFNmUFlWWWk2WWl2S1pSQmJJZ0h5UmtmWFFlUWxJbXotQncxTVA5NzlYa1djMWlzaWJTc2trTDVRcmRrLW0yNjZwaFI5cDA2eUlMdmZ0cTUyZmRJWWlsTTQzdUZMeXpYMTNYampVMjY3MVVQRXQ3SWc4WmR5QTJRU1Q1cmQtNzJwUm9hdHJaT2VxdDNBUXZZdEtHZ1NfbnMyMUJKYThkNF83QzlXMzA1SjhUamxNd1pUVnlhY2FPRGFxNU1LNTQ4SUpVSmZEUUVFQmF6VW1RVmd1MFRFTHF1UktFdnU0dFlJTlFkWEVfTlhrY1FkenFGQk9MYWJQUUNNVnhQVWJvclIyT0lxb1AxWTRySlFMZ9IBmwJBVV95cUxNemZrenRLV3ZDVXcyX3ZTNmJybmsyaklzd0p6SzVBSzZrUDZQLUdDRmtBTlRvWGlVaXZXaWREQk1Wc0wtekxFT1E3bnZQRzUtSnJlY3NMR0RNenJvaE1TRDB0LVNDWWhobXpqR3BYc1RJdFlFYkVGQWJwb1ExLXRITVlpUkdUY2hybndVbF82TVM5d3QteGFVdGx5Zkxwc0VpVGRjeGVsSUphV2stUkVOeXI0YkJTM0I5cTZYXzBXUGJRU0R1bDJiQ1pEaVhGb2VOZ096VHAyd0xNM0lpVUNLczhxek93ZXZhS19jM2VVQlNqRC0xNE1TLUFMYnpxenlMZTQ2bDA4OHJ1a1NuSEhVOHVNM3hLdEVfemxB?oc=5",
-   "ts": "2026-12-27T15:26:17Z",
-   "tags": [
-    "EQUITIES",
-    "MACRO"
-   ],
-   "srcs": [
-    "Livemint"
-   ],
-   "alt": []
-  },
-  {
    "h": "Jupiter DAO Extends Staking Rewards at Half the Rate",
    "s": "The DAO will use 100 million JUP already in its treasury to fund 2027 payouts. Jupiter says the cut is meant to discourage traders from staking JUP while shorting it.",
    "url": "https://thedefiant.io/news/defi/jupiter-dao-extends-staking-rewards-at-half-the-rate",
@@ -453,27 +550,11 @@
    ],
    "alt": [
     [
-     "The Block",
-     "Bitcoin ETFs see $282 million Christmas Eve rebound while Zcash's fund takes the crown",
-     "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQa2diT0NrQ1BxWnpkZ25QYlNUcVc2YllLNk0wRVo3T3FJeGgtY3F0SmFUVVV2d2V2ZFhBRWp1WWJLUm5fVjFFRk5pUjRjZGtsa2RRM2VnQ0ZnNms0QnUzT2kybzR5aW9IWXppM3l1dVJ0UHVfU3lxMEpoZnZlajA4bGtOWUoxT0xCcC1VdkkyWE1GSkI2cUxMUGhpN0hNTFVUdUNidTJZZlJxUWI1SWJYX0dOTTVRTUFhRjJlNlVWSXZpUEV2UncyVm80eFpJbkNNUHVwMUVn?oc=5"
-    ],
-    [
      "CryptoSlate",
      "Why Grayscale’s Bitcoin ETFs showed premiums above 2% on Christmas Eve",
      "https://cryptoslate.com/why-grayscales-bitcoin-etfs-showed-premiums-above-2-on-christmas-eve/"
     ]
    ]
-  },
-  {
-   "h": "Would a US Attack on Cuba Raise Oil Prices? Everything To Know",
-   "s": "Oil prices rose after US strikes on Venezuela and Iran. See what a US attack on Cuba could mean for crude and gasoline.",
-   "url": "https://beincrypto.com/us-attack-cuba-oil-prices/",
-   "ts": "2026-12-27T13:01:00Z",
-   "tags": [],
-   "srcs": [
-    "BeInCrypto"
-   ],
-   "alt": []
   },
   {
    "h": "Bitcoin Is Down Nearly 19% in a Month. Why Are Ethereum and Dogecoin Holding Up Better Than BTC?",
@@ -506,19 +587,6 @@
    "alt": []
   },
   {
-   "h": "Why Wall Street’s Gold Prediction Went Wrong in 2026",
-   "s": "Banks missed gold's 2026 slump. See why UBS and others still put their gold price forecast for 2027 at $5,000.",
-   "url": "https://beincrypto.com/gold-price-forecast-2027-wall-street/",
-   "ts": "2026-12-27T12:11:34Z",
-   "tags": [
-    "EQUITIES"
-   ],
-   "srcs": [
-    "BeInCrypto"
-   ],
-   "alt": []
-  },
-  {
    "h": "Lido is moving 259,596 ETH after a security incident. Who covers missed rewards?",
    "s": "Lido plans to ask Launchnodes to reimburse stETH holders, who are already earning less as validators sit offline.",
    "url": "https://cryptoslate.com/lido-is-moving-259596-eth-after-a-security-incident-who-covers-missed-rewards/",
@@ -541,20 +609,6 @@
    ],
    "srcs": [
     "Cointelegraph"
-   ],
-   "alt": []
-  },
-  {
-   "h": "How Bitcoin ETF holders can realize a taxable gain without selling a share",
-   "s": "IBIT reported an $18.52 million loss on expense sales through September, yet an investor with a lower cost basis could realize a gain.",
-   "url": "https://cryptoslate.com/how-bitcoin-etf-holders-can-realize-a-taxable-gain-without-selling-a-share/",
-   "ts": "2026-12-27T11:04:18Z",
-   "tags": [
-    "BTC",
-    "ETF"
-   ],
-   "srcs": [
-    "CryptoSlate"
    ],
    "alt": []
   },
@@ -917,6 +971,19 @@
    "alt": []
   },
   {
+   "h": "Federal Reserve raises rates again, with 2 more hikes expected in 2027 - ABC News",
+   "s": "",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOemRqUWpIMHhHVjNBVVJ0QVViRm5qWEJKWnBCWDZGNWdNRGhHVnQ2Snp2T2hpS3ZTLWoyVS03eUNjZGM2YnV6V05lcm1icm5RZ1ZnT2hBUXVkU0tDZ1VYTVYxekFzV1N1LXZ3MU5GZnBwbU5pdnVqcVhUVXUxS1ZucjlxVFpkLXpJSzktei1Ha1pZUF9PN0prc19IOWJGVmt4QnJuU1NlY0NyOXNtQWZCSlVnNTjSAboBQVVfeXFMTmlqX2NPWnU3TlNWOUU0MlkzR2FmUzZ4eGo2VDFJSXljSnRvTFhlSnJQUUl4aVdEdjM1NEtyclVFa1dCZS1YTXFGcTNpWDZnYmFjRl9wc3Y5bU1fejNPcGpIZGhudDhTY3RGRlBEdU1ZcWRYeWh3Q2toUUNCQ0ZrM2FLRjJWcFl0a0FOUUJyN1hWM2pTcGFNUEQ5b0hXLXNFcHNUdF9LZHFuTnNqYk5NOGJoTWpmY050Tlln?oc=5",
+   "ts": "2026-12-27T01:46:38Z",
+   "tags": [
+    "MACRO"
+   ],
+   "srcs": [
+    "Breaking News, Latest News and Videos"
+   ],
+   "alt": []
+  },
+  {
    "h": "UAE ‘spy sheikh’ gives up 49% stakes in Trump-backed World Liberty Financial and its proposed bank: reports",
    "s": "Democratic Sen. Richard Blumenthal, incoming chair of an investigatory Senate committee, called the donation a \"PR stunt\" on X.",
    "url": "https://www.theblock.co/news/business/2026-12-26-uae-spy-sheikh-gives-up-49-stakes-in-trump-backed-world-liberty-financial-and-its-proposed-bank-reports-457863",
@@ -939,16 +1006,9 @@
     "STABLECOIN"
    ],
    "srcs": [
-    "The Block",
-    "The Defiant"
+    "The Block"
    ],
-   "alt": [
-    [
-     "The Defiant",
-     "WSJ: North Korean Hackers Breached Binance Staff Computers",
-     "https://thedefiant.io/news/hacks/wsj-north-korean-hackers-breached-binance-staff-computers"
-    ]
-   ]
+   "alt": []
   },
   {
    "h": "Coinbase loses $86 million, more than last quarter’s operating income, to Christmas Day hack: onchain data",
@@ -1264,43 +1324,6 @@
    ],
    "srcs": [
     "Cryptonews.net"
-   ],
-   "alt": []
-  },
-  {
-   "h": "Asia’s tokenization push gains momentum in 2026 as Singapore and Hong Kong lead the way",
-   "s": "Singapore and Hong Kong led Asia's efforts to tokenize real-world assets and build out supporting infrastructure.",
-   "url": "https://www.theblock.co/news/regulation/2026-12-24-asias-tokenization-push-2026-455761",
-   "ts": "2026-12-25T02:01:02Z",
-   "tags": [],
-   "srcs": [
-    "The Block"
-   ],
-   "alt": []
-  },
-  {
-   "h": "6 of the biggest crypto security questions this year",
-   "s": "With over $9 billion in crypto stolen this year, we ask security experts the burning questions on holders’ minds heading into 2027.",
-   "url": "https://cointelegraph.com/magazine/6-of-the-biggest-crypto-security-questions-this-year?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "ts": "2026-12-25T01:49:00Z",
-   "tags": [
-    "HACK"
-   ],
-   "srcs": [
-    "Cointelegraph"
-   ],
-   "alt": []
-  },
-  {
-   "h": "Fed holds interest rates steady as inflation hits 3-year high - ABC News",
-   "s": "",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxObE9meWdub2FOS2dVY0pKYUxReEZrZGJhMnIyNG9JTEJpZlhISXFXMlZGZk1kSjRPWlRPejV6aTdXSHZnWWFkeHBvZVEydk9Sa1dLallzVGtIenB2OV9yR2daTDNrb2psQW5uZ2JSYnlOMUxmYzExZ1NBT1V3OGVlaERaZ1pPaVYwTDUyNVJCR1lJUkpoRFhhMzJha09TOVXSAaQBQVVfeXFMUGc0WHV5TzVaUnlTZjZ2Y1h3RHdSSnc0LWZoTzF3Uzk4WFkyQVByY1kxNkNoeDREX3Z6TDRSOUsyMmFvbHBGUWNlWUlXZGxJZFN6RFB5NWREWWtlRXUyMXJyUUlMTXo0cmh4NlpfT1pMUklyOGJLb1F5SDdteTItMzl5NVQybXk5U2ZQWkRGYmhnU0dJZ2hoTEFjb3FLaktRcjZNbDc?oc=5",
-   "ts": "2026-12-25T00:57:47Z",
-   "tags": [
-    "MACRO"
-   ],
-   "srcs": [
-    "Breaking News, Latest News and Videos"
    ],
    "alt": []
   }
