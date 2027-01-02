@@ -1,9 +1,104 @@
 {
- "updated": "2027-01-02T00:09:04.579270Z",
- "newest": "2027-01-02T00:00:06Z",
+ "updated": "2027-01-02T05:59:27.589956Z",
+ "newest": "2027-01-02T04:32:42Z",
  "sources_ok": 19,
  "sources_total": 21,
  "items": [
+  {
+   "h": "Will the Fed Burst the AI Bubble? Tom Lee Bets on a Different Ending",
+   "s": "Tom Lee expects the Fed to spare the AI boom. See what 6 dot-com hikes did, and if Bitcoin could gain.",
+   "url": "https://beincrypto.com/tom-lee-fed-ai-boom-bitcoin/",
+   "ts": "2027-01-02T04:32:42Z",
+   "tags": [
+    "BTC",
+    "MACRO"
+   ],
+   "srcs": [
+    "BeInCrypto"
+   ],
+   "alt": []
+  },
+  {
+   "h": "Zcash’s Shielded Transaction Share More Than Doubles",
+   "s": "ZecBlock data put the year-end share at 49%, below a reported majority, even as the amount of ZEC held in shielded pools fell.",
+   "url": "https://thedefiant.io/news/blockchains/zcash-s-shielded-transaction-share-more-than-doubles",
+   "ts": "2027-01-02T04:26:47Z",
+   "tags": [],
+   "srcs": [
+    "The Defiant"
+   ],
+   "alt": []
+  },
+  {
+   "h": "Grok 5 Outscores GPT-6.3 Astra in Low-Effort Benchmark",
+   "s": "Artificial Analysis estimated 1.4 minutes per benchmark task for both models, at 47 cents for Grok 5 and 41 cents for Astra.",
+   "url": "https://thedefiant.io/frontier/ai/grok-5-outscores-gpt-6-3-astra-in-low-effort-benchmark",
+   "ts": "2027-01-02T04:10:25Z",
+   "tags": [],
+   "srcs": [
+    "The Defiant"
+   ],
+   "alt": []
+  },
+  {
+   "h": "Alby Says It Shut Down Systems After a Security Breach",
+   "s": "The Bitcoin wallet provider said the breach affected hosted Alby Hubs. Its initial statement did not address whether users’ funds were taken.",
+   "url": "https://thedefiant.io/news/security/alby-says-it-shut-down-systems-after-a-security-breach",
+   "ts": "2027-01-02T04:08:44Z",
+   "tags": [
+    "BTC",
+    "HACK",
+    "ONCHAIN"
+   ],
+   "srcs": [
+    "The Defiant"
+   ],
+   "alt": []
+  },
+  {
+   "h": "California Requires Human Teachers in Public Schools",
+   "s": "The staffing rule also covers other school employees and contractors, but it does not ban AI tools or set a minimum amount of human-led instruction.",
+   "url": "https://thedefiant.io/frontier/regulation/california-requires-human-teachers-in-public-schools",
+   "ts": "2027-01-02T03:25:12Z",
+   "tags": [],
+   "srcs": [
+    "The Defiant"
+   ],
+   "alt": []
+  },
+  {
+   "h": "ZODL Founder Alleges Pressure Over Zcash Security Poll",
+   "s": "Josh Swihart said he suspects his opposition to the poll influenced the rejection of ZODL’s $950,000 grant request, but offered no evidence of a link.",
+   "url": "https://thedefiant.io/news/blockchains/zodl-founder-alleges-pressure-over-zcash-security-poll",
+   "ts": "2027-01-02T02:09:46Z",
+   "tags": [],
+   "srcs": [
+    "The Defiant"
+   ],
+   "alt": []
+  },
+  {
+   "h": "China’s Draft Law Would Let Beijing Order AI Shutdowns",
+   "s": "Providers of systems designated as critical would have to assess whether emergency shutdown features work. Regulators could order destruction for particularly serious violations.",
+   "url": "https://thedefiant.io/frontier/regulation/china-s-draft-law-would-let-beijing-order-ai-shutdowns",
+   "ts": "2027-01-02T01:24:47Z",
+   "tags": [],
+   "srcs": [
+    "The Defiant"
+   ],
+   "alt": []
+  },
+  {
+   "h": "California’s Age-Bracket Rules for Apps Take Effect",
+   "s": "Covered providers must require account holders to enter age information at setup. The signal sent to app developers gives an age range, not a birth date.",
+   "url": "https://thedefiant.io/frontier/regulation/california-s-age-bracket-rules-for-apps-take-effect",
+   "ts": "2027-01-02T00:54:18Z",
+   "tags": [],
+   "srcs": [
+    "The Defiant"
+   ],
+   "alt": []
+  },
   {
    "h": "ENSv2 Handles New .eth Registrations on Ethereum",
    "s": "Migration is optional for names reserved in v2. Holders can renew those names through the 28-day grace period after the reservation expires.",
@@ -16,6 +111,26 @@
     "The Defiant"
    ],
    "alt": []
+  },
+  {
+   "h": "Bitcoin Price Falls to $47,000 After U.S. and Israel Strike Iran",
+   "s": "Bitcoin Magazine Bitcoin Price Falls to $47,000 After U.S. and Israel Strike Iran The bitcoin price fell below $47,000 on New Year’s Day after the U.S. and Israel launched new strikes on Iran and Tehran fired missiles toward Israel. This post Bitcoin Price Falls to $47,000 After U.S.",
+   "url": "https://bitcoinmagazine.com/markets/bitcoin-price-falls-below-47000-iran",
+   "ts": "2027-01-01T23:36:23Z",
+   "tags": [
+    "BTC"
+   ],
+   "srcs": [
+    "Bitcoin Magazine",
+    "BeInCrypto"
+   ],
+   "alt": [
+    [
+     "BeInCrypto",
+     "US-Israel Strikes on Iran Wipe Out Bitcoin’s New Year Recovery",
+     "https://beincrypto.com/bitcoin-price-crash-us-israel-iran-strikes-2027/"
+    ]
+   ]
   },
   {
    "h": "Relay Puts Losses at About $12 Million After Bridge Incident",
@@ -332,21 +447,6 @@
    "alt": []
   },
   {
-   "h": "If the Fed Hikes Again in January, Here's What History Says Is Coming for the Stock Market",
-   "s": "",
-   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5Vc3VOeEZMYUVrQUljbTRZdE9qQUxLbUxaNHcxT0ZxYmlYeWJQMWI4NEdYUUxrbnZsckFpdGVQQUZVaE54ZnkwOGxyS3BqV0hIc0F0TnljbGt0QkdUNndPMVV1anpLcWxFQVBUbE5vN2ZQLU9IZ0ViSW5UNXFPZw?oc=5",
-   "ts": "2027-01-01T15:35:02Z",
-   "tags": [
-    "EQUITIES",
-    "MACRO"
-   ],
-   "srcs": [
-    "The Globe and Mail",
-    "AOL.com"
-   ],
-   "alt": []
-  },
-  {
    "h": "Trump signs death bets ban but a prediction market can still offer bets on leaders leaving office",
    "s": "The CFTC says a bet on Nicolás Maduro leaving office can involve assassination even when the question never mentions violence.",
    "url": "https://cryptoslate.com/trump-banned-death-bets-but-a-us-rule-could-restrict-prediction-market-on-world-leaders-leaving-office/",
@@ -356,6 +456,21 @@
    ],
    "srcs": [
     "CryptoSlate"
+   ],
+   "alt": []
+  },
+  {
+   "h": "If the Fed Hikes Again in January, Here's What History Says Is Coming for the Stock Market",
+   "s": "",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPRzZ4TEktTHgxUEV4c2lzaldRSnJWN21zd1ZKdVR4bklJdGtYQWZuNTF4SmhRcVlZcGJVR3pFWEdzdjZJcV9MdC10eHB3Y2FncXhISmZoZW93X2lISzU5SmZyaXNvZ1VFVk1TWWM2YURqdW10S3dkSHBaSC1uWVNJR0xiZHhlMk1qelhyY1dYcFdzVmpFa1dSdElVYmlNTUJkN0swYzF2WjNsUjcyS3BZaTdMMTBTVnJQUS1qQVhfanRpNXJKcFN4Mk5qWQ?oc=5",
+   "ts": "2027-01-01T15:15:02Z",
+   "tags": [
+    "EQUITIES",
+    "MACRO"
+   ],
+   "srcs": [
+    "Yahoo Finance",
+    "The Motley Fool"
    ],
    "alt": []
   },
@@ -785,17 +900,6 @@
    "alt": []
   },
   {
-   "h": "Onward to AI-Powered Super App: CoinW Marks Its 2026 Moment",
-   "s": "January 1, 2027 — CoinW, a global cryptocurrency trading platform, today released its 2026 year-end report, outlining a year of strategic expansion.",
-   "url": "https://beincrypto.com/coinw-2026-year-end-report-ai-crypto-super-app/",
-   "ts": "2027-01-01T08:00:00Z",
-   "tags": [],
-   "srcs": [
-    "BeInCrypto"
-   ],
-   "alt": []
-  },
-  {
    "h": "Coinbase’s Bitcoin Discount Wasn’t Unbroken at Daily Opens",
    "s": "Exchange data show a 0.14% discount to Binance at the Jan. 1 open, but little difference once both prices are expressed in dollars.",
    "url": "https://thedefiant.io/news/markets/coinbase-s-bitcoin-discount-wasn-t-unbroken-at-daily-opens",
@@ -805,19 +909,6 @@
    ],
    "srcs": [
     "The Defiant"
-   ],
-   "alt": []
-  },
-  {
-   "h": "2026's Best ETF Soared 4,300%, Even as Investors Headed for the Exit",
-   "s": "An obscure fund tied to oil tanker costs became the best ETF trade of 2026. Yet investors headed for the exit twice along the way. The Breakwave Tanker Shipping ETF (BWET) gained more than 4,300%. However, its share count fell 79% in the second quarter, before its steepest climb began. How a Tanker Fund Won",
-   "url": "https://beincrypto.com/best-etf-2026-tanker-fund-outflows/",
-   "ts": "2027-01-01T07:26:17Z",
-   "tags": [
-    "ETF"
-   ],
-   "srcs": [
-    "BeInCrypto"
    ],
    "alt": []
   },
@@ -841,92 +932,6 @@
    "ts": "2027-01-01T07:07:13Z",
    "tags": [
     "BTC"
-   ],
-   "srcs": [
-    "The Defiant"
-   ],
-   "alt": []
-  },
-  {
-   "h": "Crypto Tax Reporting Rules Take Effect in Hong Kong, Canada and Singapore",
-   "s": "Covered platforms must collect tax-residency details and track transactions now. The first filings are scheduled for 2028.",
-   "url": "https://thedefiant.io/converge/regulation/crypto-tax-reporting-rules-take-effect-in-hong-kong-canada-and-singapore",
-   "ts": "2027-01-01T07:04:36Z",
-   "tags": [],
-   "srcs": [
-    "The Defiant"
-   ],
-   "alt": []
-  },
-  {
-   "h": "Brasil Bitcoin Pledges No Customer Losses After Breach",
-   "s": "The Brazilian crypto exchange said in its Dec. 31 update that repairs had begun but gave no date for customers to regain access.",
-   "url": "https://thedefiant.io/news/hacks/brasil-bitcoin-pledges-no-customer-losses-after-breach",
-   "ts": "2027-01-01T06:57:28Z",
-   "tags": [
-    "BTC",
-    "HACK"
-   ],
-   "srcs": [
-    "The Defiant"
-   ],
-   "alt": []
-  },
-  {
-   "h": "Ghana Sets 70% Cold Storage Floor for Crypto Custody",
-   "s": "The rules took effect Dec. 31. Firms must also hold at least as much as they owe clients, in the same crypto asset or currency.",
-   "url": "https://thedefiant.io/converge/regulation/ghana-sets-70-cold-storage-floor-for-crypto-custody",
-   "ts": "2027-01-01T06:49:57Z",
-   "tags": [
-    "INSTITUTIONAL"
-   ],
-   "srcs": [
-    "The Defiant"
-   ],
-   "alt": []
-  },
-  {
-   "h": "AI Labs Enlist Outside Auditors Under White House Pact",
-   "s": "The voluntary accord calls for reviewers to test whether labs’ safeguards work. It does not require them to publish their findings.",
-   "url": "https://thedefiant.io/frontier/ai/ai-labs-enlist-outside-auditors-under-white-house-pact",
-   "ts": "2027-01-01T05:12:02Z",
-   "tags": [],
-   "srcs": [
-    "The Defiant"
-   ],
-   "alt": []
-  },
-  {
-   "h": "Zcash Posts Highest Daily Close Against Bitcoin Since 2018",
-   "s": "Zcash rose about 25% in dollar terms in the final week of 2026, while bitcoin gained 0.3% over the same stretch.",
-   "url": "https://thedefiant.io/news/markets/zcash-posts-highest-daily-close-against-bitcoin-since-2018",
-   "ts": "2027-01-01T00:41:25Z",
-   "tags": [
-    "BTC"
-   ],
-   "srcs": [
-    "The Defiant"
-   ],
-   "alt": []
-  },
-  {
-   "h": "River AI Releases Its 2.66 Trillion-Parameter Model",
-   "s": "River-1-Base is available for commercial use under River’s own license. The full download takes up 5.32 terabytes before developers load it into memory.",
-   "url": "https://thedefiant.io/frontier/ai/river-ai-releases-its-2-66-trillion-parameter-model",
-   "ts": "2027-01-01T00:31:28Z",
-   "tags": [],
-   "srcs": [
-    "The Defiant"
-   ],
-   "alt": []
-  },
-  {
-   "h": "One-Week Ethereum Sample Puts BN254 Pairing Use at 0.17%",
-   "s": "A scan of every 50th Ethereum block from Dec. 24 to 31 found 415 transactions that reached the built-in BN254 pairing check. Thirty-five distinct contracts called it directly.",
-   "url": "https://thedefiant.io/news/blockchains/one-week-ethereum-sample-puts-bn254-pairing-use-at-0-17",
-   "ts": "2027-01-01T00:20:05Z",
-   "tags": [
-    "ETH"
    ],
    "srcs": [
     "The Defiant"
@@ -983,19 +988,6 @@
    "alt": []
   },
   {
-   "h": "Traders expect three Fed rate hikes by June as inflation risks rise",
-   "s": "",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPTFRvOTJDZmJIemJfN0M3OHNkaWNsZmExUklvWUxuRGN2RmNnNmpTVzVjQUVORE54UnNkN0tsZHRoejhkYjdGWnJjT2ZvRFlJZDJ3Z1Y1S1lNS3F1OElTX3Qzc0pmcmttMmF5NHhkand4MHFlR1UxOWwwcXdtbzRqV0ljMVctYlRES2Q2ZEttMnVpdmVWTXBqd2JwalFtN2RuY1JnbXd4cUhZWGpYVFE?oc=5",
-   "ts": "2026-12-31T19:20:48Z",
-   "tags": [
-    "MACRO"
-   ],
-   "srcs": [
-    "Reuters"
-   ],
-   "alt": []
-  },
-  {
    "h": "CryptoQuant says bitcoin price could hit $99,000 in 2027 depending on Fed and quantum developments",
    "s": "CryptoQuant's downside, base, and upside estimates for bitcoin's 2027 high are $74,000, $84,000, and $99,000.",
    "url": "https://www.theblock.co/news/markets/2026-12-31-cryptoquant-says-bitcoin-price-could-hit-99000-in-2027-depending-on-fed-and-quantum-developments-458106",
@@ -1005,6 +997,20 @@
    ],
    "srcs": [
     "The Block"
+   ],
+   "alt": []
+  },
+  {
+   "h": "Traders expect three Fed rate hikes by June as inflation risks rise",
+   "s": "",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOS0JIZldzbjc2LUdDMk41QXE0eHptbjhXTEZYN2FrRGNMRzl2UTY4ZmtoVHVSbnIzM1VVSDlVTUF1MFQzQ0lFOVVjZ09YYl8xRGt2RXVnQVhnWmFHcE5iRXZ3N05ndzlPX2ZCRnhXTUpwQjAxNDNHak85UkdxRTlqcjZLMlJQclRxR2hKaFRRRUJWd0VIMjFhVXJYUFlIcFgwTnBYMWVFTnRJX2VvN09F?oc=5",
+   "ts": "2026-12-31T18:48:00Z",
+   "tags": [
+    "MACRO"
+   ],
+   "srcs": [
+    "Reuters",
+    "The Detroit News"
    ],
    "alt": []
   },
@@ -1425,6 +1431,19 @@
    "alt": []
   },
   {
+   "h": "Most Fed policymakers see progress on U.S. inflation as 'stalled'",
+   "s": "",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOa3VDT3ExTTRwOGRPcDIwRGV1aEVTOTh4MVRveUt3TjhkMGFMa2dlY0ZMQ0Y2YzNmUFhLcEY0QkJIZG5WcHRKSmxRZUx1czRrcU9wYUZGNXZ5QmR0RDFmNmlUZklncWxCRVUtNG5LRjZvc0k2M2k5RWxUY3VQWU8zWHZWRFpYUkZiWTZJb3dfVWNtdFBMUG9CQUcwU20ySTJEY2tXZ3RndVhHLTNJ?oc=5",
+   "ts": "2026-12-30T20:25:00Z",
+   "tags": [
+    "MACRO"
+   ],
+   "srcs": [
+    "Japan Today"
+   ],
+   "alt": []
+  },
+  {
    "h": "Zcash nears $1K, heads for back-to-back annual gains despite crypto downturn",
    "s": "Zcash’s native token ZEC is up more than 80% this year as ETF inflows exceed $260 million and developers work to improve network security.",
    "url": "https://cointelegraph.com/news/zcash-nears-1k-back-to-back-annual-gains-despite-crypto-downturn?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -1448,7 +1467,8 @@
     "MACRO"
    ],
    "srcs": [
-    "Bloomberg",
+    "Reuters",
+    "Bloomberg.com",
     "MarketWatch",
     "Cointelegraph"
    ],
@@ -1459,7 +1479,12 @@
      "https://cointelegraph.com/news/fed-officials-float-larger-rate-hikes-asinflation-progress-stalls?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
     ],
     [
-     "Bloomberg",
+     "Reuters",
+     "Fed December meeting minutes show strong lean to more rate hikes, heightened inflation concern",
+     "https://news.google.com/rss/articles/CBMitAFBVV95cUxNOEVIUWxKaG53UXROWGlEUllCOU5lZWZiX1JVbGFTZHVxN21rNGRUR0gxd0g3c3hHWEUtcmU3SWFEQi16VUNJNmJQSWFCSllxRFdrTmRRekhsd0xwRWM0THo2RUgwaTJzSVJwa2FyTWc0WC1kSTB5LTJpZEZQS19iR0I0TFE2Q1E1TTNUNTVCMlg0OE5VbV9iSkplY3dlczVqdVdOaGMwbUtYVjdhNHB4NHZGMlk?oc=5"
+    ],
+    [
+     "Bloomberg.com",
      "Fed Minutes Show All Officials Supported December Rate Hike",
      "https://news.google.com/rss/articles/CBMirwFBVV95cUxOVU9UZVZ6bzFTQThieVV5b1c1Ri0tUnFxV3IyS21sUmprcnJHTTJ4ZFBIWVRpajBUc3FHdEpkTF9GN1FVbjhubVlrcG1ES1pBVUFCNnFINklkRmZBSW8zczNpbHpaQzMteWxCdEZVOW9MNnVKaXBjdTR4QzkzRTdiMVBhQTBBWXZTMENPbTRiT0Ffc1FlRV9JMnVLMDhfOEhhSUVKSVpMajB0UXkxRlFz?oc=5"
     ]
@@ -1673,6 +1698,19 @@
    "alt": []
   },
   {
+   "h": "S&P 500 Today: Index Barely Moves Near 7,397 as Investors Weigh Death Cross, 5% Yields and Year-End Rally",
+   "s": "",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9fLVV3X01hT1h0M1lGV2JjVHNuTkhuTUxESDk3OENaTEV4SGw0aG5PNUJhdXhtLW1vdVJpeEVxbG84ZEJQd0FlSndXLXdmT0llM0dhSU01cDhTaXBEMEFZc0g2WWVWekFNdHJXYXkxUjJtRXNGZm03Vm0tTQ?oc=5",
+   "ts": "2026-12-30T14:59:18Z",
+   "tags": [
+    "EQUITIES"
+   ],
+   "srcs": [
+    "International Business Times Australia"
+   ],
+   "alt": []
+  },
+  {
    "h": "South Korea’s Fair Trade Commission Blocks Naver’s $11.4 Billion Takeover of Dunamu, Citing Competition Risks",
    "s": "Bitcoin Magazine South Korea’s Fair Trade Commission Blocks Naver’s $11.4 Billion Takeover of Dunamu, Citing Competition Risks South Korea's Fair Trade Commission rejected an examiner’s recommendation for conditional approval, warning that combining Naver’s payment business with Upbit could give one group control of…",
    "url": "https://bitcoinmagazine.com/news/south-koreas-fair-commission-naver-dunamu",
@@ -1838,56 +1876,12 @@
    "h": "At 3 a.m. tonight, the Federal Reserve's final meeting minutes of the year may reveal the pace of interest-rate hikes, with markets pricing in roughly an 85% probability of a rate increase in January.",
    "s": "",
    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOd2FXbjlseFZETkZBQ1VPZ0RJalhCY3BhQUtIeVhfVHRvTXpnd1ZNcWtieVFsX3lfMUczZmMxQXVZYVFnRC1zcEtaeDVDUFozSERKNDVJRHpTbGljY1Z1cnh6NEN6d2lvVktjWWxCRkd1TUR6eDFPR3NrbkFvUXczcUduRVJNVEJRcHBKVVdNbDZJWERENWpKYmVn?oc=5",
-   "ts": "2026-12-30T06:16:06Z",
+   "ts": "2026-12-30T06:09:00Z",
    "tags": [
     "MACRO"
    ],
    "srcs": [
     "富途牛牛"
-   ],
-   "alt": []
-  },
-  {
-   "h": "US Spot Ether ETFs See $20 Million in Net Outflows for Second Straight Session",
-   "s": "",
-   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5GczBDQWxOSmYzM1R3VXpyYktFQ3N3X2d0Yl9CWHFJSGV1WmV3QTJ0Y1pzN1dQREhqc09kSUNzVTJpWnJ1MkNpaGtCTGNha051WVB3aQ?oc=5",
-   "ts": "2026-12-30T05:31:29Z",
-   "tags": [
-    "ETF",
-    "FLOWS"
-   ],
-   "srcs": [
-    "bloomingbit"
-   ],
-   "alt": []
-  },
-  {
-   "h": "Inside XRP ETFs’ 2026: $585M Inflows, Record Outflows and Blackrock’s Criteria",
-   "s": "",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNZndGZWZ1dzJyLU54djhMNW05eWxKX1hJYVhvQ2tHTXZNX1Bib1VCVVNnS1lLeThJYmYtb2gwdzRzSVNsbE1vaDUwVWZkMTh0a1NxX2dIdWJMWTFENGRCd1N3YjVxaFNHNklfcDV6UmU1X0stYmRmd0wzeWo2d0VpaGZSdW5MZ1VvYk9PTHJWUXcyckRKUGZ2UGlzREpWbEJRMFlJTDZtZw?oc=5",
-   "ts": "2026-12-30T04:00:00Z",
-   "tags": [
-    "BTC",
-    "ETF",
-    "FLOWS",
-    "INSTITUTIONAL"
-   ],
-   "srcs": [
-    "Bitcoin News"
-   ],
-   "alt": []
-  },
-  {
-   "h": "Wednesday’s Fed Minutes Could Set the Tone for the Stock Market Heading Into 2027",
-   "s": "",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPMWVGT1ZDNUxyQ0trOXVtbVJ3N2dReEYtSXJBcTRoeEp3c0liVHRGbGhNbDlPbnVFTnlvckdtcktjcDNpcjlfaDV0dHdYU3VIMXg2Z2x2WUlTSG5PaU5ZdmFnVjJ3SGlwOVM1VnN5UUdBRHluWnlLMTJvSGdZdW9BYlUycnJmYTh6cmN5SnJ2VHZ0NFlWdmdGb0RiOW43dlJiM2lFckdYU0xwc0o5TTFSMG9WdFhGbzJndExpWkFyMjk?oc=5",
-   "ts": "2026-12-30T01:00:00Z",
-   "tags": [
-    "EQUITIES"
-   ],
-   "srcs": [
-    "Nasdaq",
-    "The Motley Fool"
    ],
    "alt": []
   }
